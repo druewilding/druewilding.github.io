@@ -1,0 +1,134 @@
+---
+layout: post
+title: "A smile in the sky: building a planetarium to understand the solar system"
+description: Why the Moon smiled at me over the equator, and what i learned building a planetarium that goes from my back garden to the Moon
+image: https://www.druewilding.com/assets/images/a-smile-in-the-sky/og-image.jpg
+tags: [creative-coding]
+---
+
+In the summer of 2016 i flew overnight from Heathrow to Johannesburg. Somewhere over the middle of Africa i looked out of the window and saw a thin crescent Moon low in the sky, lying on its back like a Cheshire Cat's smile. I'd never seen it that way before. At home the crescent always stands up, like a bow or a letter C.
+
+Johannesburg was even stranger. The Sun went across the sky the "wrong" way, from right to left. And at night, as far as i could tell, every star was one i'd never seen before.
+
+I never really understood why. So, ten years later, i built a [planetarium](https://www.druewilding.com/planetarium/) to find out.
+
+<!-- TODO: screenshot of the smiling Moon, 31 July 2016, over the Congo -->
+
+## Why the Moon smiled
+
+A crescent's lit side always faces the Sun, and just before dawn the Sun is hiding below the horizon. In London it climbs out at a slant, so the crescent leans over on its side. Near the equator the Sun comes straight up from below, so the lit side points straight down, and the crescent sits there smiling.
+
+Here it is in the planetarium. These links take you to the same moment, about 04:30 in the morning on 31 July 2016 (my best guess at when i crossed the equator):
+
+- [The Moon from the equator, over the Congo](https://www.druewilding.com/planetarium/#body=earth&lat=0&lon=21&t=2016-07-31T03:36:00Z&az=70&alt=18&fov=20&sel=moon): a perfect smile.
+- [The same Moon from Heathrow](https://www.druewilding.com/planetarium/#body=earth&lat=51.47&lon=-0.45&t=2016-07-31T03:36:00Z&az=77&alt=12&fov=20&sel=moon): tipped over on its side.
+
+The Sun going backwards has a simple answer too. From the northern half of the world you face south to see the Sun, and it goes from left to right. In Johannesburg it's in the _north_ at midday, so you face the other way, and it goes from right to left. [Here's midday in Johannesburg](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2016-07-31T10:14:00Z&az=0&alt=40&fov=90): speed the time up and watch it.
+
+And the new stars? Most of them were just stars i'd never been far enough south to see. That night the [Southern Cross](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2016-07-31T17:00:00Z&az=206&alt=42&fov=60&sel=constellation:Cru) was high in the south-west. Since then the planetarium has shown me what i missed: Orion is there too, but in the southern summer, and [upside down](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2026-12-20T21:00:00Z&az=26&alt=55&fov=80&sel=constellation:Ori). It didn't even occur to me to look for it at the time!
+
+## The sky from where you stand
+
+It started as a basic sky: the Sun, the Moon, the planets and the stars where they really are, for any place and any time. Then came **Point at sky**, which is still my favourite thing about it. Hold your phone up and the sky on the screen follows it. Tap a star and find out what it is.
+
+At first the ground was a flat line. When i added the real hills and mountains, plus the sea, lakes and rivers, something clicked. With real land under it, you could see the sky turning round the Earth, with the Sun setting behind the actual hill and not just a line.
+
+Then i wanted names on the peaks. Then towns, towers, lighthouses and observatories (it is a planetarium, after all!). That's where i hit the limits of OpenStreetMap's public servers. They're run by volunteers, they're often busy, and on a bad afternoon you got no names at all. So i built a little side project, [planetarium-labels](https://github.com/druewilding/planetarium-labels): the names of the whole world cut into small squares, so the planetarium loads just what it needs, reliably. It deserves a more technical post of its own, which is coming later.
+
+## One sky, all the way up
+
+The thing that mattered most to me was that it should all feel like _one place_. Whether you're standing in your garden, lifting off above it, riding a satellite or standing on the Moon, it's the same sky with the same stars, in the same places.
+
+So when you press **Lift off**, there's no cut to a separate "space" scene. You rise straight up, the land falls away, the sky turns black, and the stars stay exactly where they were. Then the view slowly tips down and there's the whole Earth below you, with the day and night line, city lights on the dark side, and the orbits of the Moon and the planets drawn round you in 3D.
+
+<!-- TODO: screenshot of Lift off, with the whole Earth below -->
+
+This gave me a much better feel for sizes and distances than any diagram ever did. The Moon's orbit is enormous next to the Earth, and the planets are out there along their own paths. From the ground i'm looking out sideways across them all.
+
+Time mattered too. Wherever you go, the clock keeps going as it was, so it always answers "if i were there right now, what would i see?" That meant allowing faster-than-light travel. I didn't want to say "off to Jupiter" and then sit there for 42 minutes at the speed of light. When we do go to Jupiter, i want us to zoom straight there and see it as it is right now.
+
+And it had to have **Pluto and Charon**. I'm old enough to remember when Pluto was still a planet, and it's always been a little bit sad to me that it got demoted. I love the pair of them, so much that i once did a cover of Jonathan Coulton's ["I'm Your Moon"](https://youtu.be/AqzX6dLDFY0), sung by Charon to Pluto.
+
+## Things i didn't know i'd learn
+
+So many little things surprised me along the way:
+
+- **Jupiter's moons cast shadows that aren't under them.** The shadow points straight away from the Sun, but we look from a little off to one side, so the shadow lands a little way from the moon. [Here's Io with its shadow ahead of it](https://www.druewilding.com/planetarium/#body=earth&lat=59.91&lon=10.75&t=2025-12-21T04:40:00Z&az=251.3057&alt=35.4062&fov=0.10&up=400&from=2025-12-21T04:40:00Z&sel=satellite:Io). After the Earth passes between the Sun and Jupiter, it's the other way round.
+- **Some of Jupiter's moons are a very long way out.** Himalia and Elara are around 11 million km from Jupiter, nearly 30 times as far out as our Moon is from us. Out there the Sun tugs on them so much that their orbits get stretched and wobbly.
+- **Uranus is on its side, and right now it's facing us.** Its moons go round its middle, so at the moment we see their orbits nearly face-on, like a target.
+- **The Earth's spin is a nuisance for telescopes.** Zoom in on Jupiter from the ground and it slides off the screen in under half a minute. That's why telescopes have motors to follow the stars. From orbit the view holds still, like Hubble's.
+- **The Earth's phases from the Moon** go the opposite way to the Moon's phases from here. When we have a new Moon, the Moon has a full Earth.
+
+## What the air and the city lights hide
+
+The planetarium only shows what you could really see. Every star is checked against how bright the sky is right behind it, so the Moon, the twilight, the air you're looking through and the glow of the towns around you all decide what shows.
+
+I had no idea how much difference that makes. At new Moon the sky is full of faint stars and the Milky Way. At full Moon you're left with a few hundred. Low down you're looking through up to 40 times as much air as straight up, so the stars fade and redden. Then there's the glow of the city: the Orion Nebula is an obvious misty patch from the mountains in Jotunheimen, and it's completely gone from the middle of Oslo.
+
+Turn off the Atmosphere layer and you see the sky as it is from space: the Sun shining in a black sky full of stars.
+
+### The first time i knowingly saw Saturn
+
+All of that paid off one evening this November. Just after sunset in Copenhagen i saw a bright point low in the south-east, held my phone up with Point at sky on, and there was only one thing in that direction: [Saturn](https://www.druewilding.com/planetarium/#body=earth&lat=55.68&lon=12.57&t=2026-11-28T15:53:00Z&az=124&alt=22&fov=40&sel=planet:Saturn). It looked _golden_.
+
+I don't think i'd ever knowingly seen Saturn before. And it worked _because_ the planetarium doesn't show every star all the time. In the twilight, with the city's lights and the haze low down, the faint stars weren't out yet, so there was nothing else it could be.
+
+<!-- TODO: the phone pointed at Saturn -->
+
+## There's no such thing as "up"
+
+This is the thing it's really taught me. On the ground, up is up and north is north. Out there they're just directions, and the Earth can be any way round.
+
+From the Moon, speed up time and the Earth spins in the sky "upside down", or on its side. It isn't doing anything strange: that's just how it looks from where you are.
+
+Then i added the International Space Station. You can watch it glide over from the ground, and the planetarium lists the passes you'll be able to see. Or you can press **Go there** and ride along with it, 400 km up, going round the Earth every 93 minutes with the world turning beneath you. The first time, i came in over Japan at an angle i never expected. On a map Japan always sits the same way up, but from the station it comes over the horizon however the orbit happens to cross it that time round.
+
+<!-- TODO: screenshot of riding the ISS -->
+
+Turn the view round so the Earth is _above_ you and something else clicks. You really get the sense that you're falling, all the time, and just missing. That's what Newton described with his cannonball: fire it fast enough and the ground curves away beneath it as fast as it falls, so it never lands. That's an orbit.
+
+## Going to the Moon
+
+The Moon's card has a **Go there** button. You lift off, glide across in a few seconds and land at the spot nearest to where you were, where the Earth hangs almost straight overhead. It stays there all month, nearly four times as wide as the Moon looks from home, slowly turning, with your home town marked on it.
+
+<!-- TODO: screenshot of the Earth from the Moon -->
+
+I was watching _2001: A Space Odyssey_ while building this, and it turned out to be the perfect companion. When they flew to Clavius, i was delighted to find it was a real crater i could go and stand in. Even better, in 2020 a telescope on an aeroplane really did find water there. Here's [the Earth from Clavius](https://www.druewilding.com/planetarium/#body=moon&lat=-58.4&lon=-14.4&home=59.91,10.75&tz=Europe/Oslo&t=2026-12-15T12:00:00Z&sel=earth).
+
+## Little facts everywhere
+
+What i love most is how easy it is to jump around. Every card links to the next thing, so you can go from a planet to its moons, to a crater, to a galaxy, and the back arrow takes you home again. And every card has something to know about it.
+
+The ones i love most connect the light to history. Pollux's light set off 33.8 years ago, in 1993, three years after the Hubble Space Telescope was launched. (1993 being 33.8 years ago came as a bit of a shock!) The Andromeda Galaxy's light set off about 2.5 million years ago, before our own species existed: there was no one like us around to see it go.
+
+A few more favourites:
+
+- **Betelgeuse** will one day blow up as a supernova, maybe within the next 100,000 years. It's about 500 light-years away, so i always hope it already has, sometime in the last 500 years, and the light is on its way to me now.
+- **Enceladus**, one of Saturn's moons, is spraying fresh snow out of its south pole all the time.
+- **Europa**, one of Jupiter's, has a salty ocean under its ice with more water than all the Earth's seas: one of the best places to look for life beyond the Earth.
+
+## My favourite moment
+
+This November i went to Tromsø, mostly for Arctic Pride. I was also fascinated by the short days. The pride parade started at 2pm, which was _after sunset_!
+
+That morning i'd gone up to Sydspissen to catch a glimpse of the Sun, which was hidden behind the mountains from the town itself. Back home i pasted the exact spot where i'd stood into the planetarium, and [there it was](https://www.druewilding.com/planetarium/#body=earth&lat=69.6273&lon=18.9134&tz=Europe/Oslo&t=2026-11-15T10:29:00Z&az=180&alt=2&fov=40): the Sun at its highest for the day, only a couple of degrees up, sitting between the mountains exactly as i'd seen it.
+
+<!-- TODO: my photo from Sydspissen next to the planetarium screenshot -->
+
+## Built in a week
+
+The first commit was on 22 November and this post is going up a week later. I built it with [Claude](https://claude.com/claude-code), and i'm still utterly gobsmacked by that. If someone had told me two years ago that i'd build a working model of the solar system in a week, i'd have laughed and said that was impossible. I brought the questions, the ideas and the testing outside in the cold, and Claude did a frightening amount of orbital maths.
+
+## Try it
+
+- Open [druewilding.com/planetarium](https://www.druewilding.com/planetarium/) on your phone and add it to your home screen. It works offline too.
+- Turn on **Point at sky**, hold the phone up and tap whatever you're looking at.
+- If you use Brave, you'll need to allow motion sensors for the site first (Site settings → Motion sensors → Allow).
+
+What would you look for first? I'd love to know what you find.
+
+## What's next
+
+So far you can stand on the Earth and the Moon. Next i want to go further: to the other planets and their moons, to jump between worlds and see how the solar system looks from each of them.
+
+And i can't wait to stand near Jupiter and see if its moons really look the way they do in _2001_.
