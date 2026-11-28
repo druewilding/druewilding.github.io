@@ -6,7 +6,7 @@ image: https://www.druewilding.com/assets/images/a-smile-in-the-sky/og-image.jpg
 tags: [creative-coding]
 ---
 
-In the summer of 2016 i flew overnight from Heathrow to Johannesburg. Somewhere over the middle of Africa i looked out of the window and saw a thin crescent Moon low in the sky, lying on its back like a Cheshire Cat's smile. I'd never seen it that way before.
+In the summer of 2016 i flew overnight from Heathrow to Johannesburg. Somewhere over the middle of Africa i looked out of the window and saw a thin crescent Moon in the sky, lying on its back like a Cheshire Cat's smile. I'd never seen it that way before.
 
 Johannesburg was even stranger. The Sun went across the sky the "wrong" way, from right to left. And at night, as far as i could tell, every star was one i'd never seen before.
 
@@ -25,7 +25,7 @@ Here it is in the planetarium. These links take you to the same moment, about 04
 - [The Moon from the equator, over the Congo](https://www.druewilding.com/planetarium/#body=earth&lat=0&lon=21&tz=Africa/Kinshasa&t=2016-07-30T03:36:10Z&az=68.71&alt=31.36&fov=2.00&sel=moon): a smile.
 - [The same Moon from Heathrow](https://www.druewilding.com/planetarium/#body=earth&lat=51.47&lon=-0.45&tz=Europe/London&t=2016-07-30T03:36:04Z&az=88.17&alt=20.80&fov=2.00&sel=moon): tipped over on its side.
 
-The Sun going backwards has a simple answer too. From the northern half of the world you face south to see the Sun, and it goes from left to right. In Johannesburg it's in the _north_, so you face the other way, and it goes from right to left. [Here's 10am in Johannesburg](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&tz=Africa/Johannesburg&t=2016-07-31T08:00:03Z&az=10.3&alt=30.7&fov=80.0): speed the time up and watch it. When i do, i really try to imagine where i am on the giant ball that is our planet, and picture the globe turning with me on it while the Sun stays still. The Sun only seems to go the other way because i'm facing the other way.
+The Sun going backwards has a simple answer too. From the northern half of the world you face south to see the Sun, and it goes from left to right. In Johannesburg it's in the _north_, so you face the other way, and it goes from right to left. [Here's 10am in Johannesburg](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&tz=Africa/Johannesburg&t=2016-07-31T08:00:03Z&az=39.9&alt=35.0&fov=80.0): speed the time up and watch it. When i do, i really try to imagine where i am on the giant ball that is our planet, and picture the globe turning with me on it while the Sun stays still. The Sun only seems to go the other way because i'm facing the other way.
 
 And the new stars? Most of them were just stars i'd never been far enough south to see. That night the [Southern Cross](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2016-07-31T17:00:00Z&az=206&alt=42&fov=60&sel=con:Cru) was high in the south-west. Since then the planetarium has shown me what i missed: Orion is there too, but in the southern summer, and [upside down](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2026-12-20T21:00:00Z&az=26&alt=55&fov=80&sel=con:Ori). It didn't even occur to me to look for it at the time.
 
@@ -81,7 +81,7 @@ Turn off the Atmosphere layer and you see the sky as it is from space: the Sun s
 
 ### The first time i knowingly saw Saturn
 
-All of that paid off one evening this November. Just after sunset in Copenhagen i saw a bright point low in the south-east, held my phone up with Point at sky on, and there was only one thing in that direction: [Saturn](https://www.druewilding.com/planetarium/#body=earth&lat=55.68&lon=12.57&t=2026-11-28T15:53:00Z&az=124&alt=14.0&fov=40&sel=planet:Saturn). It looked _golden_.
+All of that paid off one evening this November. About an hour after sunset in Copenhagen i saw a bright point low in the south-east, held my phone up with Point at sky on, and there was only one thing in that direction: [Saturn](https://www.druewilding.com/planetarium/#body=earth&lat=55.68&lon=12.57&t=2026-11-28T15:53:00Z&az=124&alt=22.0&fov=40&sel=planet:Saturn). It looked _golden_.
 
 I don't think i'd ever knowingly seen Saturn before. And it worked _because_ the planetarium doesn't show every star all the time. In the twilight, with the city's lights and the haze low down, the faint stars weren't out yet, so there was nothing else it could be.
 
@@ -95,7 +95,7 @@ This is probably the biggest thing it's taught me. On the ground, up is up and n
 
 From the Moon, speed up time and the Earth spins in the sky "upside down", or on its side. It isn't doing anything strange: that's just how it looks from where you are.
 
-Then i added the International Space Station. You can watch it glide over from the ground, and the planetarium lists the passes you'll be able to see. Or you can press **Go there** and ride along with it, 430 km up, going round the Earth every 93 minutes with the world turning beneath you. When i first tried it, i came in over Japan at an angle i never expected. On a map Japan always sits the same way up, but from the ISS it comes over the horizon however the orbit happens to cross it that time round.
+Then i added the International Space Station. You can watch it glide over from the ground, and the planetarium lists the passes you'll be able to see. Or you can press **Go there** and ride along with it, about 420 km up, going round the Earth every 93 minutes with the world turning beneath you. When i first tried it, i came in over Japan at an angle i never expected. On a map Japan always sits the same way up, but from the ISS it comes over the horizon however the orbit happens to cross it that time round.
 
 ![The curve of the Earth from the ISS: a winding river, a sea and a thin glow of air along the edge, with the night side on the left and Saturn, Neptune and Uranus labelled in the black sky](/assets/images/a-smile-in-the-sky/riding-the-iss.jpg)
 
@@ -109,7 +109,7 @@ The Moon's card has a **Go there** button. You lift off, glide across in a few s
 
 I was surprised by how slowly the sky turns on the Moon. It makes sense, though: the Moon always keeps the same face towards the Earth, so it only turns once a month. That's two weeks of sunshine, then two weeks of night.
 
-![A half-lit Earth hanging in a black sky full of stars, with Jupiter and Mars beside it in Leo, the constellations drawn and named around them, above the flat grey edge of the Moon's surface](/assets/images/a-smile-in-the-sky/earth-from-clavius.jpg)
+![A mostly lit Earth hanging in a black sky full of stars, with Jupiter and Mars beside it in Leo, the constellations drawn and named around them, above the flat grey edge of the Moon's surface](/assets/images/a-smile-in-the-sky/earth-from-clavius.jpg)
 
 <p align="center"><em>The Earth from Clavius</em></p>
 
@@ -127,7 +127,7 @@ Some of them connect the light to history. Pollux's light set off 33.8 years ago
 
 A few others:
 
-- **Betelgeuse** will one day blow up as a supernova, maybe within the next 100,000 years. It's about 500 light-years away, so i always hope it already has, sometime in the last 500 years, and maybe i'll get to see it in my lifetime.
+- **Betelgeuse** will one day blow up as a supernova, maybe within the next 100,000 years. It's about 500 light-years away, so i always hope it blew up around 500 years ago, and that the light is nearly here.
 - **Enceladus**, one of Saturn's moons, is spraying fresh snow out of its south pole all the time.
 - **Europa**, one of Jupiter's, has a salty ocean under its ice with more water than all the Earth's seas: one of the best places to look for life beyond the Earth.
 
@@ -157,7 +157,7 @@ I built it with [Claude Code](https://claude.com/claude-code), and i'm still utt
 - Turn on **Point at sky**, hold the phone up and tap whatever you're looking at.
 - Some browsers block motion sensors by default. If the sky doesn't move with your phone, allow motion sensors in the site settings.
 
-What would you look for first? Let me know what you find.
+What would you look for first?
 
 ## What's next
 
