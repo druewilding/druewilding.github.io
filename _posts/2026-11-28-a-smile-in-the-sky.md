@@ -20,10 +20,10 @@ A crescent's lit side always faces the Sun, and just before dawn the Sun is hidi
 
 Here it is in the planetarium. These links take you to the same moment, about 04:30 in the morning on 30 July 2016 (my best guess at when i crossed the equator):
 
-- [The Moon from the equator, over the Congo](https://www.druewilding.com/planetarium/#body=earth&lat=0&lon=21&t=2016-07-30T03:36:00Z&az=69&alt=31&fov=2&sel=moon): a smile.
-- [The same Moon from Heathrow](https://www.druewilding.com/planetarium/#body=earth&lat=51.47&lon=-0.45&t=2016-07-30T03:36:00Z&az=88&alt=21&fov=2&sel=moon): tipped over on its side.
+- [The Moon from the equator, over the Congo](https://www.druewilding.com/planetarium/#body=earth&lat=0&lon=21&tz=Africa/Kinshasa&t=2016-07-30T03:36:10Z&az=68.71&alt=31.36&fov=2.00&sel=moon): a smile.
+- [The same Moon from Heathrow](https://www.druewilding.com/planetarium/#body=earth&lat=51.47&lon=-0.45&tz=Europe/London&t=2016-07-30T03:36:04Z&az=88.17&alt=20.80&fov=2.00&sel=moon): tipped over on its side.
 
-The Sun going backwards has a simple answer too. From the northern half of the world you face south to see the Sun, and it goes from left to right. In Johannesburg it's in the _north_, so you face the other way, and it goes from right to left. [Here's 10am in Johannesburg](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2016-07-31T08:00:00Z&az=15&alt=30&fov=100): speed the time up and watch it.
+The Sun going backwards has a simple answer too. From the northern half of the world you face south to see the Sun, and it goes from left to right. In Johannesburg it's in the _north_, so you face the other way, and it goes from right to left. [Here's 10am in Johannesburg](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&tz=Africa/Johannesburg&t=2016-07-31T08:00:03Z&az=10.3&alt=30.7&fov=80.0): speed the time up and watch it. When i do, i really try to imagine where i am on the giant ball that is our planet, and picture the globe turning with me on it while the Sun stays still. The Sun only seems to go the other way because i'm facing the other way.
 
 And the new stars? Most of them were just stars i'd never been far enough south to see. That night the [Southern Cross](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2016-07-31T17:00:00Z&az=206&alt=42&fov=60&sel=con:Cru) was high in the south-west. Since then the planetarium has shown me what i missed: Orion is there too, but in the southern summer, and [upside down](https://www.druewilding.com/planetarium/#body=earth&lat=-26.2&lon=28.05&t=2026-12-20T21:00:00Z&az=26&alt=55&fov=80&sel=con:Ori). It didn't even occur to me to look for it at the time.
 
@@ -63,7 +63,7 @@ Lots of little things surprised me along the way:
 
 The planetarium only shows what you could really see. Every star is checked against how bright the sky is right behind it, so the Moon, the twilight, the air you're looking through and the glow of the towns around you all decide what shows.
 
-It makes more difference than i'd realised. At new Moon the sky is full of faint stars and the Milky Way. At full Moon you're left with a few hundred. Low down you're looking through up to 40 times as much air as straight up, so the stars fade and redden. Then there's the glow of the city: the Orion Nebula is an easy misty patch [from Møns Klint](https://www.druewilding.com/planetarium/#body=earth&lat=54.965&lon=12.535&t=2026-12-10T23:00:00Z&az=172&alt=29&fov=40&sel=dso:M42), Denmark's dark sky park, but it's [not visible from the middle of Copenhagen](https://www.druewilding.com/planetarium/#body=earth&lat=55.676&lon=12.568&t=2026-12-10T23:00:00Z&az=173&alt=29&fov=40&sel=dso:M42).
+It makes more difference than i'd realised. At new Moon the sky is full of faint stars and the Milky Way. At full Moon you're left with a few hundred. Low down you're looking through up to 40 times as much air as straight up, so the stars fade and redden. Then there's the glow of the city. From [the middle of Copenhagen](https://www.druewilding.com/planetarium/#body=earth&lat=55.676&lon=12.568&t=2026-12-10T23:00:00Z&az=173&alt=29&fov=40&sel=dso:M42) you can't see the Orion Nebula at all, because of the light pollution. Go to [Møns Klint](https://www.druewilding.com/planetarium/#body=earth&lat=54.965&lon=12.535&t=2026-12-10T23:00:00Z&az=172&alt=29&fov=40&sel=dso:M42), Denmark's dark sky park, on the same night, and there it is: a misty patch in Orion's sword.
 
 Turn off the Atmosphere layer and you see the sky as it is from space: the Sun shining in a black sky full of stars.
 
@@ -103,7 +103,7 @@ Some of them connect the light to history. Pollux's light set off 33.8 years ago
 
 A few others:
 
-- **Betelgeuse** will one day blow up as a supernova, maybe within the next 100,000 years. It's about 500 light-years away, so i always hope it already has, sometime in the last 500 years, and the light is on its way to me now.
+- **Betelgeuse** will one day blow up as a supernova, maybe within the next 100,000 years. It's about 500 light-years away, so i always hope it already has, sometime in the last 500 years, and maybe i'll get to see it in my lifetime.
 - **Enceladus**, one of Saturn's moons, is spraying fresh snow out of its south pole all the time.
 - **Europa**, one of Jupiter's, has a salty ocean under its ice with more water than all the Earth's seas: one of the best places to look for life beyond the Earth.
 
@@ -111,9 +111,13 @@ A few others:
 
 This November i went to Tromsø for Arctic Pride. I was fascinated by the short days. It amused me that the 2pm start of the pride parade was _after sunset_!
 
-That morning i'd gone down to Sydspissen to catch a glimpse of the Sun, which was hidden behind the mountains from the town itself. Back home i pasted the exact spot where i'd stood into the planetarium, and [there it was](https://www.druewilding.com/planetarium/#body=earth&lat=69.6273&lon=18.9134&tz=Europe/Oslo&t=2026-11-14T10:29:00Z&az=180&alt=2&fov=40): the Sun at its highest for the day, only a couple of degrees up, sitting between the mountains just as i'd seen it.
+That morning i'd gone down to Sydspissen to catch a glimpse of the Sun, which was hidden behind the mountains from the town itself. Back home i pasted the exact spot where i'd stood into the planetarium, and [there it was](https://www.druewilding.com/planetarium/#body=earth&lat=69.62703&lon=18.91433&tz=Europe/Oslo&t=2026-11-14T10:00:00Z&az=168.5&alt=0.0&fov=63.4): at 11am the Sun was only a couple of degrees up, nearly as high as it would get that day, sitting between the mountains just as i'd seen it.
 
-<!-- TODO: my photo from Sydspissen next to the planetarium screenshot -->
+![The low Sun sitting in a gap between snowy mountains across the water, its light making a path towards bare trees and frosty grass on the shore](/assets/images/a-smile-in-the-sky/sydspissen-photo.jpg)
+
+<p align="center"><em>Sydspissen, Tromsø, at 11am on 14 November</em></p>
+
+<!-- TODO: the planetarium at the same moment, to go with the photo -->
 
 ## Built in a week
 
