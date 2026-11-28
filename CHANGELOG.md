@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.0](https://github.com/druewilding/druewilding.github.io/compare/v1.20.0...v1.21.0) (2026-11-28)
+
+
+### Features
+
+* Add a blog post about building the planetarium, and put it in the things i've made ([#92](https://github.com/druewilding/druewilding.github.io/issues/92)) ([e7b7a1b](https://github.com/druewilding/druewilding.github.io/commit/e7b7a1bcea698a6ed9c09b88ce0995ded36e6fe3))
+
 ## [1.20.0](https://github.com/druewilding/druewilding.github.io/compare/v1.19.0...v1.20.0) (2026-11-21)
 
 
