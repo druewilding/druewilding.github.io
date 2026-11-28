@@ -114,7 +114,7 @@ I was surprised by how slowly the sky turns on the Moon. It makes sense, though:
 
 <p align="center"><em>The Earth from Clavius</em></p>
 
-I was watching _2001: A Space Odyssey_ while building this, and it turned out to be the perfect companion. When they flew to Clavius, it was fun to find it was a real crater i could go and stand in. And in 2020 a telescope on an aeroplane really did find water there. Here's [the Earth from Clavius](https://www.druewilding.com/planetarium/#body=moon&lat=-58.4&lon=-14.4&home=55.68,12.57&tz=Europe/Copenhagen&t=2026-12-15T12:00:00Z&sel=earth).
+I was watching _2001: A Space Odyssey_ while building this, and it turned out to be the perfect companion. When they flew to Clavius, and dug up the monolith in Tycho, i was excited to learn they're real places, both marked on the planetarium's map of the Moon. Here's [the Earth from Clavius](https://www.druewilding.com/planetarium/#body=moon&lat=-58.4&lon=-14.4&home=55.68,12.57&tz=Europe/Copenhagen&t=2026-12-15T12:00:00Z&sel=earth).
 
 ## Little facts everywhere
 
