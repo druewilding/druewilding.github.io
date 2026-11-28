@@ -71,6 +71,7 @@ Take the screenshots yourself with Playwright, using the real Google Chrome (`ch
 - **Show old versions without touching the repo:** `git archive <commit> | tar -x -C <scratchpad dir>`, then serve that folder. Never switch branches or edit Drue's working copies. (For chess, copy `js/firebase-config.js` into the copy. Never overwrite the original.)
 - **The cover image** (`og-image.jpg`) is 1200×630 JPEG, and is also the picture at the top of the post:
   - Render it straight at that size, from a small HTML page.
+  - Make it survive cropping: post cards and phones crop it to a square-ish middle, and shrink it a lot. Keep the main subject in the centre, and don't put a title or other text on it (text near the edges gets cut off, and small text can't be read). Check a 630×630 crop from the middle before using it.
   - For a collage, crop out each screenshot's empty margins, centre each site's main content, and give tiles a little shadow.
   - Put the background on a soft gradient (dots on top are nice), not a flat grey that looks like a missing image.
 - **Size and alt text:** JPEG, about 1600px wide at most, `sips` for converting and resizing. Write alt text that describes what's actually in the picture.
