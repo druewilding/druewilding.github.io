@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.1](https://github.com/druewilding/druewilding.github.io/compare/v1.21.0...v1.21.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* Fix when Orion can be seen from Johannesburg in the planetarium post ([#96](https://github.com/druewilding/druewilding.github.io/issues/96)) ([9bf5e4e](https://github.com/druewilding/druewilding.github.io/commit/9bf5e4ee9107fe1929fdb9d8789cb3a64f55487b))
+
 ## [1.21.0](https://github.com/druewilding/druewilding.github.io/compare/v1.20.0...v1.21.0) (2026-11-28)
 
 
