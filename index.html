@@ -33,7 +33,12 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
   <h3 class="bento-group__title">{{ group.group }}</h3>
   <div class="bento">
     {% for project in group.projects %}
-      <a class="tile{% if project.size == 'wide' %} tile--wide{% endif %}{% if project.size == 'feature' %} tile--feature{% endif %}" href="{{ project.url }}">
+      {% capture tile_classes %}tile{% if project.size == 'wide' %} tile--wide{% endif %}{% if project.size == 'feature' %} tile--feature{% endif %}{% if project.size == 'two-thirds' %} tile--two-thirds{% endif %}{% if project.size == 'third' %} tile--third{% endif %}{% endcapture %}
+      {% assign tile_post = nil %}
+      {% if project.post %}{% for p in site.posts %}{% if p.slug == project.post %}{% assign tile_post = p %}{% endif %}{% endfor %}{% endif %}
+      {% comment %} A tile with a blog post can't be one big link (links can't
+      hold links), so its title link stretches over the tile instead {% endcomment %}
+      {% if tile_post %}<div class="{{ tile_classes }}">{% else %}<a class="{{ tile_classes }}" href="{{ project.url }}">{% endif %}
         <span class="tile__image">
           {% if project.live == 'daily' %}
             <span class="tile__live-colour"><span data-daily-hex>#??????</span></span>
@@ -43,12 +48,13 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
         </span>
         <span class="tile__body">
           {% if project.kicker %}<span class="tile__kicker">{{ project.kicker }}</span>{% endif %}
-          <span class="tile__title">{{ project.title }}</span>
+          <span class="tile__title">{% if tile_post %}<a class="tile__link" href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</span>
           <span class="tile__desc">{{ project.description }}</span>
           {% if project.size == 'feature' %}<span class="tile__cta">Play it</span>{% endif %}
+          {% if tile_post %}<a class="tile__post" href="{{ tile_post.url | relative_url }}">Read the blog post</a>{% endif %}
         </span>
         {% if project.note %}<span class="tile__note hand">{{ project.note }}</span>{% endif %}
-      </a>
+      {% if tile_post %}</div>{% else %}</a>{% endif %}
     {% endfor %}
   </div>
   </div>

@@ -1,11 +1,43 @@
 # Projects on the homepage, in groups. Each group gets a heading.
 #   size: wide    -> spans two columns, image beside the text
 #   size: feature -> spans the whole row, big picture beside the text
+#   size: two-thirds / third -> a pair that shares a row, 2:1 on wide
+#                    screens (the bigger one has its picture beside the text)
 #   live: daily   -> shows today's colour instead of a screenshot
 #   kicker:       -> a small line above the title
 #   note:         -> a handwritten note on the tile (keep it short)
+#   post:         -> a blog post's slug, linked from the tile ("Read the blog post")
 # Tip: a group looks tidiest when its tiles fill rows of four
 # (a wide tile counts as two).
+
+- group: Useful things
+  projects:
+    - title: Planetarium
+      url: /planetarium/
+      image: planetarium.jpg
+      size: two-thirds
+      description: "The sky as it is right now, wherever you are, over the real skyline. Point your phone at the sky to learn what you're looking at, lift off into orbit, stand on the Moon or ride the ISS."
+      note: look up!
+      post: a-smile-in-the-sky
+    - title: planetarium-labels
+      url: "https://github.com/druewilding/planetarium-labels"
+      image: planetarium-labels.jpg
+      size: third
+      description: "My own API, made of static files: 2.4 million mountains, towns and landmarks from OpenStreetMap, for naming the skyline in the planetarium"
+    - title: klods
+      url: /klods/
+      image: klods.jpg
+      size: wide
+      description: A tiny, themeable component library for HTML, CSS and JavaScript, with a Ruby gem too. It feels like building with lego.
+      note: this site is built with it!
+    - title: KnitThis
+      url: /knitthis/
+      image: knitthis.png
+      description: Knitting and crochet patterns, one step at a time
+    - title: Det Danske Alfabet
+      url: "https://rvedotrc.github.io/det-danske-alfabet/"
+      image: det-danske-alfabet.jpg
+      description: Type a letter and hear it in Danish, in three different voices. Kept alive by Rachel Evans.
 
 - group: Games & toys
   projects:
@@ -30,23 +62,6 @@
       url: /howoldami/
       image: howoldami.png
       description: Work out your exact age
-
-- group: Useful things
-  projects:
-    - title: klods
-      url: /klods/
-      image: klods.jpg
-      size: wide
-      description: A tiny, themeable component library for HTML, CSS and JavaScript, with a Ruby gem too. It feels like building with lego.
-      note: this site is built with it!
-    - title: KnitThis
-      url: /knitthis/
-      image: knitthis.png
-      description: Knitting and crochet patterns, one step at a time
-    - title: Det Danske Alfabet
-      url: "https://rvedotrc.github.io/det-danske-alfabet/"
-      image: det-danske-alfabet.jpg
-      description: Type a letter and hear it in Danish, in three different voices. Kept alive by Rachel Evans.
 
 - group: Colour & CSS art
   projects:
