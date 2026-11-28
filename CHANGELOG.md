@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.2](https://github.com/druewilding/druewilding.github.io/compare/v1.21.1...v1.21.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* Fix the Clavius bit and add Tycho ([#98](https://github.com/druewilding/druewilding.github.io/issues/98)) ([1c93c84](https://github.com/druewilding/druewilding.github.io/commit/1c93c84527b1fdb306ce10128afc55d97f78e15c))
+
 ## [1.21.1](https://github.com/druewilding/druewilding.github.io/compare/v1.21.0...v1.21.1) (2026-11-28)
 
 
