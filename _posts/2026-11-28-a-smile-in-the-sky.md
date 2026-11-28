@@ -12,7 +12,9 @@ Johannesburg was even stranger. The Sun went across the sky the "wrong" way, fro
 
 I never really understood why. So, ten years later, i built a [planetarium](https://www.druewilding.com/planetarium/) to find out.
 
-<!-- TODO: screenshot of the smiling Moon, 30 July 2016, over the Congo -->
+![A thin crescent Moon lying on its back like a smile, its dark side faintly lit, in a dark sky](/assets/images/a-smile-in-the-sky/smile-over-the-equator.jpg)
+
+<p align="center"><em>The smile over the Congo, 30 July 2016</em></p>
 
 ## Why the Moon smiled
 
@@ -41,7 +43,9 @@ It was important to me that it should all feel like _one place_. Whether you're 
 
 So when you press **Lift off**, there's no cut to a separate "space" scene. You rise straight up, the land falls away, the sky turns black, and the stars stay exactly where they were. Then the view slowly tips down and there's the whole Earth below you, with the day and night line, city lights on the dark side, and the orbits of the Moon and the planets drawn round you in 3D.
 
-<!-- TODO: screenshot of Lift off, with the whole Earth below -->
+![The Earth from 6,000 km up with north at the top: Europe in daylight with Copenhagen marked, North Africa below it, the night side coming in from the east, and the Milky Way behind](/assets/images/a-smile-in-the-sky/lift-off.jpg)
+
+<p align="center"><em>6,000 km above Copenhagen</em></p>
 
 This gave me a much better feel for sizes and distances than diagrams ever had. The Moon's orbit is enormous next to the Earth, and the planets are out there along their own paths. From the ground i'm looking out sideways across them all.
 
@@ -59,11 +63,19 @@ Lots of little things surprised me along the way:
 - **The Earth's spin is a nuisance for telescopes.** Zoom in on Jupiter from the ground and it slides off the screen in under half a minute. That's why telescopes have motors to follow the stars. Press Lift off instead and you hover in one spot while the Earth turns beneath you, so Jupiter stays put.
 - **The Earth's phases from the Moon** go the opposite way to the Moon's phases from here. When we have a new Moon, the Moon has a full Earth.
 
+![Jupiter up close, with its stripes, Io a tiny dot just off its left edge, and Io's shadow a small black dot on the clouds](/assets/images/a-smile-in-the-sky/io-and-its-shadow.jpg)
+
+<p align="center"><em>Io and its shadow on Jupiter</em></p>
+
 ## What the air and the city lights hide
 
 The planetarium only shows what you could really see. Every star is checked against how bright the sky is right behind it, so the Moon, the twilight, the air you're looking through and the glow of the towns around you all decide what shows.
 
 It makes more difference than i'd realised. At new Moon the sky is full of faint stars and the Milky Way. At full Moon you're left with a few hundred. Low down you're looking through up to 40 times as much air as straight up, so the stars fade and redden. Then there's the glow of the city. From [the middle of Copenhagen](https://www.druewilding.com/planetarium/#body=earth&lat=55.676&lon=12.568&t=2026-12-10T23:00:00Z&az=173&alt=29&fov=40&sel=dso:M42) you can't see the Orion Nebula at all, because of the light pollution. Go to [Møns Klint](https://www.druewilding.com/planetarium/#body=earth&lat=54.965&lon=12.535&t=2026-12-10T23:00:00Z&az=172&alt=29&fov=40&sel=dso:M42), Denmark's dark sky park, on the same night, and there it is: a misty patch in Orion's sword.
+
+![Orion's belt and sword, with the stars named, and the Orion Nebula a soft grey glow around the Trapezium](/assets/images/a-smile-in-the-sky/orion-from-mons-klint.jpg)
+
+<p align="center"><em>The Orion Nebula from Møns Klint</em></p>
 
 Turn off the Atmosphere layer and you see the sky as it is from space: the Sun shining in a black sky full of stars.
 
@@ -73,7 +85,9 @@ All of that paid off one evening this November. Just after sunset in Copenhagen 
 
 I don't think i'd ever knowingly seen Saturn before. And it worked _because_ the planetarium doesn't show every star all the time. In the twilight, with the city's lights and the haze low down, the faint stars weren't out yet, so there was nothing else it could be.
 
-<!-- TODO: the phone pointed at Saturn -->
+![An illustration: a phone held up against a twilight sky over dark countryside, its screen showing Saturn in the planetarium with Point at sky on, with Saturn a golden dot in the sky beside it, and trees and a farmhouse along the skyline](/assets/images/a-smile-in-the-sky/saturn-on-the-phone.jpg)
+
+<p align="center"><em>A recreation of that evening</em></p>
 
 ## There's no such thing as "up"
 
@@ -83,15 +97,21 @@ From the Moon, speed up time and the Earth spins in the sky "upside down", or on
 
 Then i added the International Space Station. You can watch it glide over from the ground, and the planetarium lists the passes you'll be able to see. Or you can press **Go there** and ride along with it, 430 km up, going round the Earth every 93 minutes with the world turning beneath you. When i first tried it, i came in over Japan at an angle i never expected. On a map Japan always sits the same way up, but from the ISS it comes over the horizon however the orbit happens to cross it that time round.
 
-<!-- TODO: screenshot of riding the ISS -->
+![The curve of the Earth from the ISS: a winding river, a sea and a thin glow of air along the edge, with the night side on the left and Saturn, Neptune and Uranus labelled in the black sky](/assets/images/a-smile-in-the-sky/riding-the-iss.jpg)
+
+<p align="center"><em>Riding the ISS over southern Russia</em></p>
 
 Turn the view round so the Earth is _above_ you and something else clicks. You get the sense that you're falling, all the time, and just missing. That's what Newton described with a cannonball: fire it fast enough and the ground curves away beneath it as fast as it falls, so it never lands. That's an orbit.
 
 ## Going to the Moon
 
-The Moon's card has a **Go there** button. You lift off, glide across in a few seconds and land at the spot nearest to where you were, where the Earth hangs almost straight overhead. It stays there all month, nearly four times as wide as the Moon looks from home, slowly turning, with your home town marked on it.
+The Moon's card has a **Go there** button. You lift off, glide across in a few seconds and land at the spot nearest to where you were, where the Earth hangs almost straight overhead. It stays there all month, nearly four times as wide as the Moon looks from home.
 
-<!-- TODO: screenshot of the Earth from the Moon -->
+I was surprised by how slowly the sky turns on the Moon. It makes sense, though: the Moon always keeps the same face towards the Earth, so it only turns once a month. That's two weeks of sunshine, then two weeks of night.
+
+![A half-lit Earth hanging in a black sky full of stars, with Jupiter and Mars beside it in Leo, the constellations drawn and named around them, above the flat grey edge of the Moon's surface](/assets/images/a-smile-in-the-sky/earth-from-clavius.jpg)
+
+<p align="center"><em>The Earth from Clavius</em></p>
 
 I was watching _2001: A Space Odyssey_ while building this, and it turned out to be the perfect companion. When they flew to Clavius, it was fun to find it was a real crater i could go and stand in. And in 2020 a telescope on an aeroplane really did find water there. Here's [the Earth from Clavius](https://www.druewilding.com/planetarium/#body=moon&lat=-58.4&lon=-14.4&home=55.68,12.57&tz=Europe/Copenhagen&t=2026-12-15T12:00:00Z&sel=earth).
 
@@ -99,7 +119,11 @@ I was watching _2001: A Space Odyssey_ while building this, and it turned out to
 
 It's easy to jump around. Every card links to the next thing, so you can go from a planet to its moons, to a crater, to a galaxy, and the back arrow takes you home again. And every card has something to know about it.
 
-Some of them connect the light to history. Pollux's light set off 33.8 years ago, in 1993, three years after the Hubble Space Telescope was launched. (1993 being 33.8 years ago came as a bit of a shock!) The Andromeda Galaxy's light set off about 2.5 million years ago, before our own species existed.
+Some of them connect the light to history. Pollux's light set off 33.8 years ago, in 1993, three years after the Hubble Space Telescope was launched. (1993 being 33.8 years ago came as a bit of a shock!) The Andromeda Galaxy's light set off about 2.5 million years ago, when our ancestors were already making stone tools, but long before our own species existed.
+
+![The planetarium with Pollux picked out in Gemini, and its card open beside it: 33.8 years of light travel time, light that left in 1993, and a note that it set off 3 years after the Hubble Space Telescope was launched](/assets/images/a-smile-in-the-sky/pollux-card.jpg)
+
+<p align="center"><em>Pollux and its card</em></p>
 
 A few others:
 
@@ -111,17 +135,21 @@ A few others:
 
 This November i went to Tromsø for Arctic Pride. I was fascinated by the short days. It amused me that the 2pm start of the pride parade was _after sunset_!
 
-That morning i'd gone down to Sydspissen to catch a glimpse of the Sun, which was hidden behind the mountains from the town itself. Back home i pasted the exact spot where i'd stood into the planetarium, and [there it was](https://www.druewilding.com/planetarium/#body=earth&lat=69.62703&lon=18.91433&tz=Europe/Oslo&t=2026-11-14T10:00:00Z&az=168.5&alt=0.0&fov=63.4): at 11am the Sun was only a couple of degrees up, nearly as high as it would get that day, sitting between the mountains just as i'd seen it.
+That morning i'd gone down to Sydspissen, the south tip of Tromsøya (the island the town is on), to catch a glimpse of the Sun, which was hidden behind the mountains from the town itself. Back home i pasted the exact spot where i'd stood into the planetarium, and [there it was](https://www.druewilding.com/planetarium/#body=earth&lat=69.62703&lon=18.91433&tz=Europe/Oslo&t=2026-11-14T10:00:00Z&az=168.5&alt=0.0&fov=63.4): at 11am the Sun was only a couple of degrees up, nearly as high as it would get that day, sitting between the mountains just as i'd seen it.
 
 ![The low Sun sitting in a gap between snowy mountains across the water, its light making a path towards bare trees and frosty grass on the shore](/assets/images/a-smile-in-the-sky/sydspissen-photo.jpg)
 
 <p align="center"><em>Sydspissen, Tromsø, at 11am on 14 November</em></p>
 
-<!-- TODO: the planetarium at the same moment, to go with the photo -->
+![The planetarium's view from Sydspissen: the Sun just above a dip in the mountains across the water, its light making a path on the sea, with the peaks named](/assets/images/a-smile-in-the-sky/sydspissen-planetarium.jpg)
+
+<p align="center"><em>The same moment in the planetarium</em></p>
 
 ## Built in a week
 
-The first commit was on 22 November and this post is going up a week later. I built it with [Claude Code](https://claude.com/claude-code), and i'm still utterly gobsmacked by that. If someone had told me two years ago that i'd build a working model of the solar system in a week, i'd have laughed and said that was impossible. I brought the questions, the ideas and the testing outside in the cold, and Claude Code did the orbital maths, on top of Don Cross's [Astronomy Engine](https://github.com/cosinekitty/astronomy), which had already done a lot of the hard work.
+I started working on the planetarium on Sunday 22 November. Over lunch my friend André asked, "What's your next project? You're always working on something!" I told him about the planetarium idea, and he said, "Let's make it this afternoon!" He started off helping me, then decided he wanted to build his own, in a totally different creative direction. By the end of the afternoon i had the first working prototype, and this post is going up a week later.
+
+I built it with [Claude Code](https://claude.com/claude-code), and i'm still utterly gobsmacked by that. If someone had told me two years ago that i'd build a working model of the solar system in a week, i'd have laughed and said that was impossible. I brought the questions, the ideas and the testing outside in the cold, and Claude Code did the orbital maths, on top of Don Cross's [Astronomy Engine](https://github.com/cosinekitty/astronomy), which had already done a lot of the hard work.
 
 ## Try it
 
@@ -135,4 +163,4 @@ What would you look for first? Let me know what you find.
 
 So far you can stand on the Earth and the Moon. Next i want to go further: to the other planets and their moons, to jump between worlds and see how the solar system looks from each of them.
 
-And i'm looking forward to standing near Jupiter and finding out if its moons really look the way they do in _2001: A Space Odyssey_.
+And i'm looking forward to flying to Jupiter and finding out if its moons really look the way they do in _2001: A Space Odyssey_.
