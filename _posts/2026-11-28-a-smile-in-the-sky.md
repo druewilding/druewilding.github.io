@@ -4,6 +4,7 @@ title: "A smile in the sky: building a planetarium to understand the solar syste
 description: Why the Moon smiled at me over the equator, and what i learned building a planetarium that goes from my back garden to the Moon
 image: https://www.druewilding.com/assets/images/a-smile-in-the-sky/og-image.jpg
 tags: [creative-coding]
+mastodon: https://tech.lgbt/@druewilding/117696256025773200
 ---
 
 In the summer of 2016 i flew overnight from Heathrow to Johannesburg. Somewhere over the middle of Africa i looked out of the window and saw a thin crescent Moon in the sky, lying on its back like a Cheshire Cat's smile. I'd never seen it that way before.
