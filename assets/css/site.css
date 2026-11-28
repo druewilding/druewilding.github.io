@@ -434,7 +434,8 @@ a:hover {
 .post-card:hover,
 .tile:hover,
 .post-card:focus-visible,
-.tile:focus-visible {
+.tile:focus-visible,
+.tile:has(.tile__link:focus-visible) {
   transform: translate(calc(var(--lift) * -1), calc(var(--lift) * -1));
   box-shadow: var(--lift) var(--lift) 0 var(--drue-hero);
   text-decoration: none;
@@ -631,13 +632,15 @@ a:hover {
 }
 
 @media (min-width: 40rem) {
-  .tile--wide {
+  .tile--wide,
+  .tile--two-thirds {
     grid-column: span 2;
     grid-template-columns: 1.25fr 1fr;
     grid-template-rows: none;
   }
 
-  .tile--wide .tile__image {
+  .tile--wide .tile__image,
+  .tile--two-thirds .tile__image {
     aspect-ratio: auto;
     min-height: 100%;
     border-bottom: 0;
@@ -645,16 +648,19 @@ a:hover {
     border-radius: calc(var(--klods-radius-lg) - 1px) 0 0 calc(var(--klods-radius-lg) - 1px);
   }
 
-  .tile--wide .tile__body {
+  .tile--wide .tile__body,
+  .tile--two-thirds .tile__body {
     justify-content: center;
     padding: 1.5rem;
   }
 
-  .tile--wide .tile__title {
+  .tile--wide .tile__title,
+  .tile--two-thirds .tile__title {
     font-size: 1.5rem;
   }
 
-  .tile--wide .tile__desc {
+  .tile--wide .tile__desc,
+  .tile--two-thirds .tile__desc {
     font-size: 1rem;
   }
 }
@@ -1969,10 +1975,77 @@ kbd {
   }
 }
 
+/* ── Tiles with a blog post ─────────────────────────────────────────── */
+
+/* The title link stretches over the whole tile, and the post link sits on top */
+.tile__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tile__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+/* Keyboard focus rings the whole tile, like an ordinary tile */
+.tile__link:focus-visible {
+  outline: none;
+}
+
+.tile:has(.tile__link:focus-visible) {
+  outline: 3px solid var(--klods-color-accent);
+  outline-offset: 3px;
+}
+
+.tile__post {
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.tile__post::after {
+  content: " →";
+}
+
+/* ── Two-thirds and third tiles ───────────────────────────────────────── */
+
+/* Below four columns they act like a wide tile and a normal one. From four
+   columns (4 × 15rem + 3 gaps), the group switches to twelve narrow columns,
+   so the pair can share a row 2:1 and the other tiles keep their sizes. */
+@container (min-width: 64.5rem) {
+  .bento:has(.tile--two-thirds) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .bento:has(.tile--two-thirds) > .tile {
+    grid-column: span 3;
+  }
+
+  .bento:has(.tile--two-thirds) > .tile--wide {
+    grid-column: span 6;
+  }
+
+  .bento:has(.tile--two-thirds) > .tile--third {
+    grid-column: span 4;
+  }
+
+  .bento:has(.tile--two-thirds) > .tile--two-thirds {
+    grid-column: span 8;
+    grid-template-columns: 1.6fr 1fr;
+  }
+}
+
 /* ── Project groups ───────────────────────────────────────────────────── */
 
 .bento-group {
   display: grid;
+  /* Lets a group change its columns by its own width (see two-thirds) */
+  container-type: inline-size;
   /* Room for handwritten notes that hang above the first row */
   gap: 1.5rem;
   min-width: 0;
