@@ -93,3 +93,8 @@ Drue sends nudges one at a time. For each one:
 - Run `npx prettier --check .`, `npx eslint` and `npm test` (load Node with fnm and Ruby with rvm first). Rebuild with `bundle exec jekyll build`, then check the post for broken images and sideways scrolling.
 - Mention anything you noticed in _other_ repos (docs typos, version drift), but don't change them.
 - Never commit. Suggest a conventional commit message, e.g. `feat: Add a blog post about building klods, my own CSS component library`.
+- **Social posts:** when you write the Mastodon and LinkedIn posts, tell Drue where to post them:
+  - Mastodon: https://tech.lgbt/@druewilding
+  - LinkedIn: https://www.linkedin.com/
+
+  Once Drue has tooted, ask for the toot's URL and add `mastodon:` to the post's front matter.
