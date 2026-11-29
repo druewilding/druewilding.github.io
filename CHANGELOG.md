@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.22.0](https://github.com/druewilding/druewilding.github.io/compare/v1.21.2...v1.22.0) (2026-11-29)
+
+
+### Features
+
+* Add a blog post about downloading the whole planet for the planetarium's labels ([#100](https://github.com/druewilding/druewilding.github.io/issues/100)) ([4c6ff38](https://github.com/druewilding/druewilding.github.io/commit/4c6ff38216290fd5361f5261549814c59aedf827))
+
+
+### Documentation
+
+* Link the planetarium-labels post to its Mastodon thread ([#104](https://github.com/druewilding/druewilding.github.io/issues/104)) ([5a2648d](https://github.com/druewilding/druewilding.github.io/commit/5a2648dee7956e0d5ebea140aab29086d1dc3825))
+* Say where to post on Mastodon and LinkedIn in the co-writing skill ([#102](https://github.com/druewilding/druewilding.github.io/issues/102)) ([0a2e250](https://github.com/druewilding/druewilding.github.io/commit/0a2e250cb268f53d26e97a2547afe2eb0257bbb5))
+
 ## [1.21.2](https://github.com/druewilding/druewilding.github.io/compare/v1.21.1...v1.21.2) (2026-11-28)
 
 
