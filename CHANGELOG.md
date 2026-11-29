@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.22.1](https://github.com/druewilding/druewilding.github.io/compare/v1.22.0...v1.22.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* Revert some text that got put back in wrongly ([#105](https://github.com/druewilding/druewilding.github.io/issues/105)) ([7f6e851](https://github.com/druewilding/druewilding.github.io/commit/7f6e851fe14e2f03f8cc4fe3c69e7d6f79da2bfe))
+
 ## [1.22.0](https://github.com/druewilding/druewilding.github.io/compare/v1.21.2...v1.22.0) (2026-11-29)
 
 
