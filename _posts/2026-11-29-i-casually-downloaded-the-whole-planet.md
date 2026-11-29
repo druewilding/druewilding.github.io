@@ -128,7 +128,9 @@ One idea that didn't work out: streaming the whole 80 GB planet file through Osm
 
 ## Working with Claude
 
-I built this with [Claude Code](https://claude.com/claude-code). It set up the workflow so the data could be downloaded and processed on GitHub Actions and published as soon as it had it all. I couldn't have done this without Claude, but Claude wouldn't have done it without me. That's how i think about working with AI now: i'm much better with it, but i'm still the one who makes things happen in the first place, and there's plenty of testing and checking left for me to do.
+I built this with [Claude Code](https://claude.com/claude-code). It set up the workflow so the data could be downloaded and processed on GitHub Actions and published as soon as it had it all. It had never occurred to me that GitHub Pages could publish something that isn't committed to the repo. That was all Claude's idea.
+
+I couldn't have done this without Claude, but Claude wouldn't have done it without me. That's how i think about working with AI now: i'm much better with it, but i'm still the one who makes things happen in the first place, and there's plenty of testing and checking left for me to do.
 
 ## Names everywhere
 
