@@ -4,6 +4,7 @@ title: "I casually downloaded the whole planet"
 description: I couldn't rely on OpenStreetMap's public servers, so i built my own API out of static files, on GitHub Actions
 image: https://www.druewilding.com/assets/images/i-casually-downloaded-the-whole-planet/og-image.jpg
 tags: [creative-coding]
+mastodon: https://tech.lgbt/@druewilding/117698857684811120
 ---
 
 In [A smile in the sky](/2026/11/28/a-smile-in-the-sky.html) i promised a more technical post about the names on the planetarium's skyline. This is it.
