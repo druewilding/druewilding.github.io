@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.22.0](https://github.com/druewilding/druewilding.github.io/compare/v1.21.2...v1.22.0) (2026-11-29)
+
+
+### Features
+
+* Add a blog post about downloading the whole planet for the planetarium's labels ([#100](https://github.com/druewilding/druewilding.github.io/issues/100)) ([4c6ff38](https://github.com/druewilding/druewilding.github.io/commit/4c6ff38216290fd5361f5261549814c59aedf827))
+
 ## [1.21.2](https://github.com/druewilding/druewilding.github.io/compare/v1.21.1...v1.21.2) (2026-11-28)
 
 
