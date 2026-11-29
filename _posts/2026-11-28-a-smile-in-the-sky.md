@@ -36,7 +36,7 @@ The planetarium started as a basic sky: the Sun, the Moon, the planets and the s
 
 At first the ground was a flat line. When i added the real hills and mountains, plus the sea, lakes and rivers, something clicked. With real land under it, you could see the sky turning round the Earth, with the Sun setting behind the actual hill and not just a line.
 
-Then i wanted names on the peaks. Then towns, towers, lighthouses and observatories (it is a planetarium, after all). That's where i hit the limits of OpenStreetMap's public servers. They're run by volunteers, they're often busy, and on a bad afternoon you got no names at all. So i built a little side project, [planetarium-labels](https://github.com/druewilding/planetarium-labels): the names of the whole world cut into small squares, so the planetarium loads just what it needs, reliably. It deserves a more technical post of its own, which is coming later.
+Then i wanted names on the peaks. Then towns, towers, lighthouses and observatories (it is a planetarium, after all). That's where i hit the limits of OpenStreetMap's public servers. They're run by volunteers, they're often busy, and on a bad afternoon you got no names at all. So i built a little side project, [planetarium-labels](https://github.com/druewilding/planetarium-labels): the names of the whole world cut into small squares, so the planetarium loads just what it needs, reliably. There's [a more technical post](/2026/11/29/i-casually-downloaded-the-whole-planet.html) all about it.
 
 ## One sky, all the way up
 
