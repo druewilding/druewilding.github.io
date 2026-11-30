@@ -6,13 +6,13 @@ image: https://www.druewilding.com/assets/images/a-new-splash-of-colour-every-da
 tags: [creative-coding]
 ---
 
-I love colour and light. I like having colour in my life: colourful clothes, purple, pink and blue, changing the colour of my hair. That's quite a change from an earlier part of my life, when i used to wear all black.
+I love colour and light. I like having colour in my life: colourful clothes, dyed hair. That's quite a change from an earlier part of my life, when i used to wear all black.
 
-[Daily Color](/daily-color/) gives every day its own colour, and since [the redesign](/2026/11/17/redesigning-my-site.html) this site changes with it. Now my computer does too.
+[Daily Color](/daily-color/) gives every day its own colour, and this site changes every day to match (there's more about that in [the redesign](/2026/11/17/redesigning-my-site.html)). Now my computer does too.
 
 ## Northern lights
 
-Until today, my desktop picture was this one: the northern lights, a couple of weeks ago in Norway.
+For the last few weeks, my desktop picture has been this one: the northern lights, taken recently in Norway.
 
 ![Me, a dark silhouette standing on a snowy rock, under wide green bands of the northern lights in a starry sky](/assets/images/a-new-splash-of-colour-every-day/dafjord.jpg)
 
@@ -26,10 +26,10 @@ I brought Claude a few ideas: paint chips like the ones in a DIY shop, gradients
 
 Open [the wallpaper](https://www.druewilding.com/daily-color/wallpaper) full screen to see today's. Add to the address to see other days:
 
-- `?date=2027-01-01` for any date
-- `?date=tomorrow`, or `today`, or `yesterday`
-- `?date=random` for any day this century
-- `?plain` to leave the label off
+- [`?date=2027-01-01`](https://www.druewilding.com/daily-color/wallpaper?date=2027-01-01) for any date
+- [`?date=tomorrow`](https://www.druewilding.com/daily-color/wallpaper?date=tomorrow), or [`today`](https://www.druewilding.com/daily-color/wallpaper?date=today), or [`yesterday`](https://www.druewilding.com/daily-color/wallpaper?date=yesterday)
+- [`?date=random`](https://www.druewilding.com/daily-color/wallpaper?date=random) for any day this century
+- [`?plain`](https://www.druewilding.com/daily-color/wallpaper?plain) to leave the label off
 
 Here's a beautiful one i found:
 
@@ -45,7 +45,7 @@ The date decides where the colours sit, how the folds bend and where the light c
 
 We fiddled with the grain and the dithering until i liked it. In the corner there's a small label with the day, the date and a dot of the day's pure colour, the one the whole picture grew from.
 
-![Close up of the label on a purple wallpaper: Wednesday, 23 July 2064, and a lilac dot next to #c971e6](/assets/images/a-new-splash-of-colour-every-day/label.jpg)
+![Close up of the label on a deep blue wallpaper: Monday, 30 November 2026, and a dot of the same blue, with a faint ring, next to #1f0bf0](/assets/images/a-new-splash-of-colour-every-day/label.jpg)
 
 ## Everything matches
 
@@ -59,7 +59,7 @@ If you just want it on your desktop, [Plash](https://sindresorhus.com/plash) is 
 
 But Plash can't change the lock screen. It shows the page in a window behind your desktop icons, on top of your real wallpaper, and the lock screen only ever shows the real one.
 
-So [daily-color](https://github.com/druewilding/daily-color) has a script for Macs. It takes a picture of the wallpaper for each of your screens, at that screen's full size and sharpness, and sets it as your real wallpaper. The lock screen follows along. You'll need [Node.js](https://nodejs.org/) and Google Chrome:
+So [daily-color](https://github.com/druewilding/daily-color) has a script for Mac. It takes a picture of the wallpaper for each of your screens, at that screen's full size and sharpness, and sets it as your real wallpaper. The lock screen follows along. You'll need [Node.js](https://nodejs.org/) and Google Chrome:
 
 ```sh
 git clone https://github.com/druewilding/daily-color.git
@@ -75,8 +75,8 @@ A few more options:
 - `npm run wallpaper -- --plain` leaves the label off
 - `npm run wallpaper -- --uninstall` stops the nightly change
 
-macOS only lets apps change the wallpaper on the desktop you're using, so if you use more than one Space, the others keep their old picture.
+## Over to you
 
-## Your favourite dates
+Every day of every year has its own wallpaper, so there are a lot to find. Have a click around with [`?date=random`](https://www.druewilding.com/daily-color/wallpaper?date=random), and tell me your favourite dates on Mastodon!
 
-Every day of every year has its own wallpaper, so there are a lot to find. Have a click around with `?date=random`, and tell me your favourite dates on Mastodon!
+The script only works on a Mac for now. If you use Windows or Linux and fancy helping me make it work there too, open [an issue on GitHub](https://github.com/druewilding/daily-color/issues) or give me a shout on Mastodon.
