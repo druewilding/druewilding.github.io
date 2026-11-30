@@ -4,6 +4,7 @@ title: "A new splash of colour every day"
 description: A wallpaper that changes colour every night, lock screen and all
 image: https://www.druewilding.com/assets/images/a-new-splash-of-colour-every-day/og-image.jpg
 tags: [creative-coding]
+mastodon: https://tech.lgbt/@druewilding/117706395359217121
 ---
 
 I love colour and light. I like having colour in my life: colourful clothes, dyed hair. That's quite a change from an earlier part of my life, when i used to wear all black.
