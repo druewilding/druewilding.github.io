@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.23.0](https://github.com/druewilding/druewilding.github.io/compare/v1.22.1...v1.23.0) (2026-11-30)
+
+
+### Features
+
+* Add a blog post about the daily wallpaper, a new splash of colour every day ([#107](https://github.com/druewilding/druewilding.github.io/issues/107)) ([47b9c81](https://github.com/druewilding/druewilding.github.io/commit/47b9c81b4d58b55b1ab0329293ed3ff8f7cc966c))
+
 ## [1.22.1](https://github.com/druewilding/druewilding.github.io/compare/v1.22.0...v1.22.1) (2026-11-29)
 
 
