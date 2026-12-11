@@ -1915,7 +1915,7 @@ kbd {
   justify-items: center;
 }
 
-/* ── Feature tile (Merlin's Castle) ───────────────────────────────────── */
+/* ── Feature tiles ────────────────────────────────────────────────────── */
 
 .tile--feature {
   grid-column: 1 / -1;
