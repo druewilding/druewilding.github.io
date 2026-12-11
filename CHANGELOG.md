@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.25.2](https://github.com/druewilding/druewilding.github.io/compare/v1.25.1...v1.25.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* Link to the Plural Pride Symbol at its new address ([#125](https://github.com/druewilding/druewilding.github.io/issues/125)) ([ad0c1e7](https://github.com/druewilding/druewilding.github.io/commit/ad0c1e73893ac1e394d484378febb4efabf163c8))
+
 ## [1.25.1](https://github.com/druewilding/druewilding.github.io/compare/v1.25.0...v1.25.1) (2026-12-11)
 
 
