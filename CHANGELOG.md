@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.25.0](https://github.com/druewilding/druewilding.github.io/compare/v1.24.0...v1.25.0) (2026-12-11)
+
+
+### Features
+
+* Update the How Old Am I? picture for the redesign ([#115](https://github.com/druewilding/druewilding.github.io/issues/115)) ([56c7307](https://github.com/druewilding/druewilding.github.io/commit/56c7307dd6f2938fdb6b2ad88e3d3de2170274bb))
+
+
+### Continuous Integration
+
+* Install Chromium without its system packages ([#116](https://github.com/druewilding/druewilding.github.io/issues/116)) ([ca0cd93](https://github.com/druewilding/druewilding.github.io/commit/ca0cd93105acfdfd96ab47455d32c91445ef8541))
+* Release and deploy only when asked ([#118](https://github.com/druewilding/druewilding.github.io/issues/118)) ([74f9617](https://github.com/druewilding/druewilding.github.io/commit/74f9617f1a79c8bc4399f626f3d4ab104e4e2339))
+
 ## [1.24.0](https://github.com/druewilding/druewilding.github.io/compare/v1.23.0...v1.24.0) (2026-12-11)
 
 
