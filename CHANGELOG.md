@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.24.0](https://github.com/druewilding/druewilding.github.io/compare/v1.23.0...v1.24.0) (2026-12-11)
+
+
+### Features
+
+* Add a blog post about dayglow, my dashboard in the colour of the day ([#111](https://github.com/druewilding/druewilding.github.io/issues/111)) ([ccd0ac1](https://github.com/druewilding/druewilding.github.io/commit/ccd0ac1979f70a500f33c08b1f25df00cd224a36))
+
+
+### Documentation
+
+* Link to the Mastodon post for dayglow ([#113](https://github.com/druewilding/druewilding.github.io/issues/113)) ([cf5356b](https://github.com/druewilding/druewilding.github.io/commit/cf5356bc40478fbb8d63aa4accb38cb0a862d611))
+
 ## [1.23.0](https://github.com/druewilding/druewilding.github.io/compare/v1.22.1...v1.23.0) (2026-11-30)
 
 
