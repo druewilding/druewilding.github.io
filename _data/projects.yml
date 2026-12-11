@@ -12,6 +12,14 @@
 
 - group: Useful things
   projects:
+    - title: dayglow
+      url: /dayglow/
+      image: dayglow.jpg
+      size: feature
+      kicker: A dashboard for a second screen
+      description: "The time, the weather, your calendar and pull requests, on frosted glass over a slowly drifting aurora in the colour of the day. Add the widgets you want and arrange them how you like. Everything stays in your browser."
+      note: "it's on my desk at work"
+      post: dayglow
     - title: Planetarium
       url: /planetarium/
       image: planetarium.jpg

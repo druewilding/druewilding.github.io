@@ -1915,7 +1915,7 @@ kbd {
   justify-items: center;
 }
 
-/* ── Feature tile (Merlin's Castle) ───────────────────────────────────── */
+/* ── Feature tiles ────────────────────────────────────────────────────── */
 
 .tile--feature {
   grid-column: 1 / -1;
@@ -2032,6 +2032,10 @@ kbd {
 
   .bento:has(.tile--two-thirds) > .tile--third {
     grid-column: span 4;
+  }
+
+  .bento:has(.tile--two-thirds) > .tile--feature {
+    grid-column: 1 / -1;
   }
 
   .bento:has(.tile--two-thirds) > .tile--two-thirds {
