@@ -57,6 +57,12 @@ Merging to `main` doesn't put anything live, so a post can wait on `main` until 
 
 To deploy an older release again, run **Deploy please** by hand and name the version, e.g. `v1.24.0`.
 
+You can also put `main` live without a release: run **Deploy please** by hand with `main`. For a new post:
+
+1. Merge the post and deploy `main`.
+2. Toot about it.
+3. Merge the `mastodon:` link in a follow-up pull request, then release.
+
 ## Writing a post
 
 Add a Markdown file to `_posts/` named `YYYY-MM-DD-some-title.md`:
