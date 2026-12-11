@@ -46,7 +46,16 @@ Visit http://localhost:4000
 
 `npm test` builds the site and runs the Playwright tests in `test/` against it, on port 4100 so it doesn't clash with `npm run dev`. The first time, install the browser with `npx playwright install chromium`. They check the home page, the blog, the feed and the 404 page, and that the main pages have no JavaScript errors or broken links. Links to projects in `_data/projects.yml` are skipped, since those live in their own repos.
 
-GitHub Pages builds the site itself, with an older Jekyll (3.10) and only these plugins: jekyll-paginate, jekyll-seo-tag and jekyll-feed. Anything else has to be plain Liquid.
+The live site is built with GitHub's own Jekyll build, which uses an older Jekyll (3.10) and only these plugins: jekyll-paginate, jekyll-seo-tag and jekyll-feed. Anything else has to be plain Liquid.
+
+## Releasing
+
+Merging to `main` doesn't put anything live, so a post can wait on `main` until it's ready. When you want to publish:
+
+1. Run **Release please** by hand (Actions → Release please → Run workflow). It opens a pull request with the next version and changelog.
+2. Merge that pull request. That makes the release, and the release deploys itself to GitHub Pages.
+
+To deploy an older release again, run **Deploy please** by hand and name the version, e.g. `v1.24.0`.
 
 ## Writing a post
 
