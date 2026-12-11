@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.25.1](https://github.com/druewilding/druewilding.github.io/compare/v1.25.0...v1.25.1) (2026-12-11)
+
+
+### Chores
+
+* Update @playwright/test to 1.66.0 ([#123](https://github.com/druewilding/druewilding.github.io/issues/123)) ([6b3356b](https://github.com/druewilding/druewilding.github.io/commit/6b3356bd571e19655d44760a2f769747111a02cc))
+* Update dependencies ([#122](https://github.com/druewilding/druewilding.github.io/issues/122)) ([4ab4943](https://github.com/druewilding/druewilding.github.io/commit/4ab494335682b8264c0bca92fae6b116dd58f7f3))
+
+
+### Documentation
+
+* Make it obvious that you can also deploy from main ([#120](https://github.com/druewilding/druewilding.github.io/issues/120)) ([f101e10](https://github.com/druewilding/druewilding.github.io/commit/f101e10b80c52e8800ac711e5f1f237d81c98272))
+
+
+### Continuous Integration
+
+* Use the shared workflows from druewilding/workflows ([#121](https://github.com/druewilding/druewilding.github.io/issues/121)) ([d6531fe](https://github.com/druewilding/druewilding.github.io/commit/d6531fe3314f76b5ce50d6063c7790b6dc22f897))
+
 ## [1.25.0](https://github.com/druewilding/druewilding.github.io/compare/v1.24.0...v1.25.0) (2026-12-11)
 
 
