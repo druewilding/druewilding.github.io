@@ -12,6 +12,8 @@ name: Deploy please
 #
 # It builds with GitHub's own Jekyll build (Jekyll 3.10 and the plugins GitHub
 # Pages allows), the same as GitHub Pages used to build the site from main.
+#
+# The steps are shared: https://github.com/druewilding/workflows
 
 on:
   release:
@@ -28,39 +30,9 @@ permissions:
   pages: write
   id-token: write
 
-# One deployment at a time, and never cut one off halfway
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - id: release
-        name: Choose what to deploy
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ github.event.release.tag_name || inputs.version }}
-        run: |
-          tag="${VERSION:-$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}"
-          echo "Deploying $tag"
-          echo "tag=$tag" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ steps.release.outputs.tag }}
-
-      - uses: actions/jekyll-build-pages@v1
-
-      - uses: actions/upload-pages-artifact@v5
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+  deploy-please:
+    uses: druewilding/workflows/.github/workflows/deploy-please.yml@v1
+    with:
+      version: ${{ inputs.version }}
+      jekyll: true
