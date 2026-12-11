@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.25.3](https://github.com/druewilding/druewilding.github.io/compare/v1.25.2...v1.25.3) (2026-12-11)
+
+
+### Chores
+
+* Update the Plural Pride Symbol preview image and description ([#127](https://github.com/druewilding/druewilding.github.io/issues/127)) ([91c4b93](https://github.com/druewilding/druewilding.github.io/commit/91c4b939007f4b769a8d95f025f59b587fdd0138))
+
 ## [1.25.2](https://github.com/druewilding/druewilding.github.io/compare/v1.25.1...v1.25.2) (2026-12-11)
 
 
