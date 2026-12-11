@@ -2,10 +2,13 @@ name: Deploy please
 
 # Puts a release of the site on GitHub Pages at www.druewilding.com.
 #
-# Only releases go live: merging to main deploys nothing until release please
-# makes a release of it. A new release deploys itself. Run it by hand
-# (Actions → Deploy please → Run workflow) to deploy the latest release again,
-# or name another one, e.g. v1.24.0, to roll back.
+# Merging to main deploys nothing until release please makes a release of it.
+# A new release deploys itself. Run it by hand (Actions → Deploy please → Run
+# workflow) to deploy the latest release again, or name another one, e.g.
+# v1.24.0, to roll back.
+#
+# Name main to deploy it as it is, without a release, e.g. to put a new post
+# live before tooting about it. The next release includes it anyway.
 #
 # It builds with GitHub's own Jekyll build (Jekyll 3.10 and the plugins GitHub
 # Pages allows), the same as GitHub Pages used to build the site from main.
@@ -17,7 +20,7 @@ on:
     inputs:
       version:
         type: string
-        description: Release to deploy (leave empty for the latest)
+        description: Release to deploy, or main (leave empty for the latest release)
         required: false
 
 permissions:
@@ -35,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: release
-        name: Choose the release
+        name: Choose what to deploy
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ github.event.release.tag_name || inputs.version }}
