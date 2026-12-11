@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.25.0](https://github.com/druewilding/druewilding.github.io/compare/v1.24.0...v1.25.0) (2026-12-11)
+
+
+### Features
+
+* Update the How Old Am I? picture for the redesign ([#115](https://github.com/druewilding/druewilding.github.io/issues/115)) ([56c7307](https://github.com/druewilding/druewilding.github.io/commit/56c7307dd6f2938fdb6b2ad88e3d3de2170274bb))
+
 ## [1.24.0](https://github.com/druewilding/druewilding.github.io/compare/v1.23.0...v1.24.0) (2026-12-11)
 
 
