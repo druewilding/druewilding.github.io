@@ -50,7 +50,7 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
           {% if project.kicker %}<span class="tile__kicker">{{ project.kicker }}</span>{% endif %}
           <span class="tile__title">{% if tile_post %}<a class="tile__link" href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</span>
           <span class="tile__desc">{{ project.description }}</span>
-          {% if project.size == 'feature' %}<span class="tile__cta">Play it</span>{% endif %}
+          {% if project.size == 'feature' %}<span class="tile__cta">{{ project.cta | default: 'Play it' }}</span>{% endif %}
           {% if tile_post %}<a class="tile__post" href="{{ tile_post.url | relative_url }}">Read the blog post</a>{% endif %}
         </span>
         {% if project.note %}<span class="tile__note hand">{{ project.note }}</span>{% endif %}

@@ -5,6 +5,7 @@
 #                    screens (the bigger one has its picture beside the text)
 #   live: daily   -> shows today's colour instead of a screenshot
 #   kicker:       -> a small line above the title
+#   cta:          -> the button on a feature tile ("Play it" if left out)
 #   note:         -> a handwritten note on the tile (keep it short)
 #   post:         -> a blog post's slug, linked from the tile ("Read the blog post")
 # Tip: a group looks tidiest when its tiles fill rows of four
@@ -12,6 +13,15 @@
 
 - group: Useful things
   projects:
+    - title: dayglow
+      url: /dayglow/
+      image: dayglow.jpg
+      size: feature
+      kicker: A dashboard for a second screen
+      cta: Try it
+      description: "The time, the weather, your calendar and pull requests, on frosted glass over a slowly drifting aurora in the colour of the day. Add the widgets you want and arrange them how you like. Everything stays in your browser."
+      note: "it's on my desk at work"
+      post: dayglow
     - title: Planetarium
       url: /planetarium/
       image: planetarium.jpg

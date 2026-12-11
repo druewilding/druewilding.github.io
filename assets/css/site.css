@@ -2034,6 +2034,10 @@ kbd {
     grid-column: span 4;
   }
 
+  .bento:has(.tile--two-thirds) > .tile--feature {
+    grid-column: 1 / -1;
+  }
+
   .bento:has(.tile--two-thirds) > .tile--two-thirds {
     grid-column: span 8;
     grid-template-columns: 1.6fr 1fr;
