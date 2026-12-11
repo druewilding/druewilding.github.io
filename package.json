@@ -27,7 +27,7 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.61.1",
+    "@playwright/test": "1.66.0",
     "eslint-config-plus-prettier": "5.0.0"
   },
   "prettier": "eslint-config-plus-prettier/prettier"
