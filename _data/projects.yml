@@ -106,10 +106,10 @@
 
 - group: Pride & personal
   projects:
-    - title: Plural Pride Logo
-      url: /plural-pride-logo/
-      image: plural-pride-logo.jpg
-      description: A scalable version of the plural pride logo
+    - title: Plural Pride Symbol
+      url: /plural-pride/
+      image: plural-pride.jpg
+      description: A scalable version of the plural pride symbol
     - title: Pride Flags
       url: /prideflags/
       image: pride-flags.png
