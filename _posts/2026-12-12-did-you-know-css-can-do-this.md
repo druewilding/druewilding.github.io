@@ -6,7 +6,7 @@ image: https://www.druewilding.com/assets/images/did-you-know-css-can-do-this/og
 tags: [creative-coding]
 ---
 
-A few years ago at work, we were importing large background images, and i was sure CSS could draw them instead. So one evening in February 2024 i made [Fancy Gradients](https://www.druewilding.com/fancy-gradients/) to show off some CSS gradient ideas, then [Gradient Painter](https://www.druewilding.com/gradient-painter/) to paint my own, and added the ones i liked to the gallery. The last three commits that night are called _"final tweaks before bed"_, _"come on i need to sleep"_ and _"add a couple more just for fun"_ 😂
+A few years ago at work, we were importing large background images, and i was sure CSS could draw them instead. So one evening in February 2024 i made [Fancy Gradients](https://www.druewilding.com/fancy-gradients/) to show off some CSS gradient ideas, then [Gradient Painter](https://www.druewilding.com/gradient-painter/) to paint my own. The last three commits that night are called _"final tweaks before bed"_, _"come on i need to sleep"_ and _"add a couple more just for fun"_ 😂
 
 ## Before and after
 
@@ -112,7 +112,7 @@ Fancy Gradients is a gallery of ideas. Pick one to see it big, with its CSS unde
 
 The first one is different every day. It's made from the day's colours from [Daily Color](https://www.druewilding.com/daily-color/), like [this site](/2026/11/17/redesigning-my-site.html), [my wallpaper](/2026/11/30/a-new-splash-of-colour-every-day.html) and [my dashboard](/2026/12/11/dayglow.html). I've been finding ways to bring more colour into my life lately, and this is one more.
 
-![Fancy Gradients with today picked: a soft glow of pink and lilac over a deep plum corner, with the gradient cards on the left](/assets/images/did-you-know-css-can-do-this/today.jpg)
+![Fancy Gradients with today picked: a soft glow of pink and lilac over a deep plum corner, with the gradient cards on the left. Underneath it says "the colours of 12 December, from daily-color", with a dance switch and buttons to remix in the painter, full screen and surprise me](/assets/images/did-you-know-css-can-do-this/today.jpg)
 
 There are a few more things to try:
 
