@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.26.0](https://github.com/druewilding/druewilding.github.io/compare/v1.25.3...v1.26.0) (2026-12-12)
+
+
+### Features
+
+* Add a blog post about painting backgrounds with CSS gradients ([#130](https://github.com/druewilding/druewilding.github.io/issues/130)) ([127ab43](https://github.com/druewilding/druewilding.github.io/commit/127ab43e38c41f4976d0f2c2c62768ad1a7aa39d))
+* Link the gradients blog post to its Mastodon thread ([#131](https://github.com/druewilding/druewilding.github.io/issues/131)) ([9c51489](https://github.com/druewilding/druewilding.github.io/commit/9c5148916e4f3ec9c53ad0c1f0335ba15c7c558e))
+* Show the gradient sites side by side with new pictures, and hide Byskilt for now ([#129](https://github.com/druewilding/druewilding.github.io/issues/129)) ([f989187](https://github.com/druewilding/druewilding.github.io/commit/f989187c175ec2e0adc5dd37b76a8852eadaa65b))
+
 ## [1.25.3](https://github.com/druewilding/druewilding.github.io/compare/v1.25.2...v1.25.3) (2026-12-11)
 
 
