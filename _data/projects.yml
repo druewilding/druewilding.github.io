@@ -7,6 +7,7 @@
 #   kicker:       -> a small line above the title
 #   note:         -> a handwritten note on the tile (keep it short)
 #   post:         -> a blog post's slug, linked from the tile ("Read the blog post")
+#   hidden: true  -> leaves it off the homepage, but keeps it here for later
 # Tip: a group looks tidiest when its tiles fill rows of four
 # (a wide tile counts as two).
 
@@ -73,6 +74,16 @@
 
 - group: Colour & CSS art
   projects:
+    - title: Fancy Gradients
+      url: /fancy-gradients/
+      image: fancy-gradients.jpg
+      size: wide
+      description: A collection of CSS gradients to copy, remix in the painter
+    - title: Gradient Painter
+      url: /gradient-painter/
+      image: gradient-painter.jpg
+      size: wide
+      description: Tap to drop blobs of colour and paint your own CSS gradient
     - title: Daily Color
       url: /daily-color/
       live: daily
@@ -82,15 +93,6 @@
       url: /random-art/
       image: random-art.jpg
       description: Randomly generated, ever-changing abstract art
-    - title: Gradient Painter
-      url: /gradient-painter/
-      image: gradient-painter.jpg
-      size: wide
-      description: Make your own beautiful CSS gradients
-    - title: Fancy Gradients
-      url: /fancy-gradients/
-      image: fancy-gradients.jpg
-      description: A collection of CSS gradient ideas
     - title: Clock
       url: /clock/
       image: clock.jpg
@@ -102,6 +104,7 @@
     - title: Byskilt
       url: /byskilt/
       image: byskilt.png
+      hidden: true
       description: A 3D rendering of the sign that welcomes you to Danish towns
 
 - group: Pride & personal
