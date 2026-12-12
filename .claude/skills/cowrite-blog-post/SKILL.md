@@ -64,7 +64,7 @@ Check facts against the source (code, git history, changelogs, live sites), not 
 
 Take the screenshots yourself with Playwright, using the real Google Chrome (`channel: "chrome"`). Its bundled Chromium can hang on some sites. Put the screenshot scripts and raw PNGs in the scratchpad, and save the finished JPEGs in `assets/images/<post-slug>/`.
 
-- **Light mode by default.** Ask whether a site looks better in dark (chess does).
+- **Light or dark:** ask Drue for each post. Some sites look better in dark (chess, the gradient sites).
 - **Show the thing doing its thing:** paint a blob on a painting app, turn on a switch, start a game so "Your move" appears. An empty canvas or an all-off form doesn't explain anything.
 - **Fit the window to the content:** a narrower window for a single component, so it isn't stretched across 1400px, and a taller one if the crop needs to go below the fold. Screenshot an element, or clip to it, rather than the whole page.
 - **Use the docs for component variants:** a screenshot of the docs example (e.g. every status colour) beats describing them.
