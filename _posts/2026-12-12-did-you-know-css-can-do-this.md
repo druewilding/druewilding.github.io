@@ -4,6 +4,7 @@ title: "Did you know CSS can do this?"
 description: Paint soft, colourful backgrounds by looking at them, then copy the CSS. Gradient Painter and Fancy Gradients, all grown up and working together.
 image: https://www.druewilding.com/assets/images/did-you-know-css-can-do-this/og-image.jpg
 tags: [creative-coding]
+mastodon: https://tech.lgbt/@druewilding/117773467090232808
 ---
 
 A few years ago at work, we were importing large background images, and i was sure CSS could draw them instead. So one evening in February 2024 i made [Fancy Gradients](https://www.druewilding.com/fancy-gradients/) to show off some CSS gradient ideas, then [Gradient Painter](https://www.druewilding.com/gradient-painter/) to paint my own. The last three commits that night are called _"final tweaks before bed"_, _"come on i need to sleep"_ and _"add a couple more just for fun"_ 😂
