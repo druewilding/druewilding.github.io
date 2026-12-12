@@ -33,6 +33,7 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
   <h3 class="bento-group__title">{{ group.group }}</h3>
   <div class="bento">
     {% for project in group.projects %}
+      {% if project.hidden %}{% continue %}{% endif %}
       {% capture tile_classes %}tile{% if project.size == 'wide' %} tile--wide{% endif %}{% if project.size == 'feature' %} tile--feature{% endif %}{% if project.size == 'two-thirds' %} tile--two-thirds{% endif %}{% if project.size == 'third' %} tile--third{% endif %}{% endcapture %}
       {% assign tile_post = nil %}
       {% if project.post %}{% for p in site.posts %}{% if p.slug == project.post %}{% assign tile_post = p %}{% endif %}{% endfor %}{% endif %}
