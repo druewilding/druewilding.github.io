@@ -22,4 +22,4 @@ On top of those:
 - **Colours come from tokens.** Use the klods tokens (`--klods-color-*`) and the site's `--drue-*` tokens, never fixed colours, so everything follows the daily colour. Any change to the colour maths in `_includes/daily-theme.js` must keep every day (and random dice colours) at 4.5:1 contrast or better, in both modes; test across at least two years of dates.
 - **The CV's print layout must not change.** Screen-only styles go inside `@media screen`. After touching the CV, compare print renders before and after.
 - **No `!important`.** Use specificity or a media query instead.
-- **Images:** JPEG (WebP only for transparency), resized as the README says. Social preview images stay JPEG at 1200×630. Screenshots for blog posts are taken in light mode.
+- **Images:** JPEG (WebP only for transparency), resized as the README says. Social preview images stay JPEG at 1200×630. For blog post screenshots, ask Drue whether to take them in light or dark mode.
