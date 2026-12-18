@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.27.0](https://github.com/druewilding/druewilding.github.io/compare/v1.26.0...v1.27.0) (2026-12-18)
+
+
+### Features
+
+* Add a blog post about building Graft, my own git client, in four days ([#134](https://github.com/druewilding/druewilding.github.io/issues/134)) ([fd2c974](https://github.com/druewilding/druewilding.github.io/commit/fd2c974467518bc52a3fdacb4216efd7295c5586))
+* Add Graft and Learn Toki Pona to the portfolio, in a new Tools group ([#133](https://github.com/druewilding/druewilding.github.io/issues/133)) ([d9b7b50](https://github.com/druewilding/druewilding.github.io/commit/d9b7b50cca2ab9ce387fcfef121665424c9a1197))
+* Link the Graft blog post to its Mastodon thread ([#135](https://github.com/druewilding/druewilding.github.io/issues/135)) ([dd0aced](https://github.com/druewilding/druewilding.github.io/commit/dd0acedacfbade636627e5bc69c2ad5b6d24e2d0))
+
 ## [1.26.0](https://github.com/druewilding/druewilding.github.io/compare/v1.25.3...v1.26.0) (2026-12-12)
 
 
