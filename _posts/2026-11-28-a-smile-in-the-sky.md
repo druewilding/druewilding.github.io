@@ -3,7 +3,7 @@ layout: post
 title: "A smile in the sky: building a planetarium to understand the solar system"
 description: Why the Moon smiled at me over the equator, and what i learned building a planetarium that goes from my back garden to the Moon
 image: https://www.druewilding.com/assets/images/a-smile-in-the-sky/og-image.jpg
-tags: [creative-coding]
+tags: [creative-coding, ai]
 mastodon: https://tech.lgbt/@druewilding/117696256025773200
 ---
 
