@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.28.0](https://github.com/druewilding/druewilding.github.io/compare/v1.27.0...v1.28.0) (2026-12-18)
+
+
+### Features
+
+* Refresh the portfolio and blog social preview images ([#137](https://github.com/druewilding/druewilding.github.io/issues/137)) ([8605cac](https://github.com/druewilding/druewilding.github.io/commit/8605cacb0c816c5e05109119fe26821528ceff8d))
+
 ## [1.27.0](https://github.com/druewilding/druewilding.github.io/compare/v1.26.0...v1.27.0) (2026-12-18)
 
 
