@@ -61,6 +61,7 @@
       size: two-thirds
       description: A tiny, themeable component library for HTML, CSS and JavaScript, with a Ruby gem too. It feels like building with lego.
       note: this site is built with it!
+      post: building-with-bricks
     - title: planetarium-labels
       url: "https://github.com/druewilding/planetarium-labels"
       image: planetarium-labels.jpg
