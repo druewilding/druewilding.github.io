@@ -77,6 +77,14 @@
       kicker: Remake of a 1983 BBC Micro adventure
       description: "Anita Straker's adventure game for the BBC Micro, rebuilt from the original program. A painted picture for every place, music and sound effects, or the original teletext screen if you prefer. Plays in your browser, and offline on phones and iPads."
       note: "i'm very proud of this one"
+    - title: Byskilt
+      url: /byskilt/
+      image: byskilt.jpg
+      size: feature
+      kicker: The town behind the sign
+      description: "The sign that welcomes you to Danish towns, with a whole 3D town hidden behind the silhouette. Go through it, look around or ride a bike, in any season, by day or night. More than 100 real towns have their own sights to find."
+      note: come on in!
+      cta: Enter town
     - title: Chess Variants
       url: /chess/
       image: chess.jpg
@@ -121,11 +129,6 @@
       url: /nyhavn/
       image: nyhavn.jpg
       description: Nyhavn in pure CSS
-    - title: Byskilt
-      url: /byskilt/
-      image: byskilt.png
-      hidden: true
-      description: A 3D rendering of the sign that welcomes you to Danish towns
 
 - group: Pride & personal
   projects:
