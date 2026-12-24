@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.29.0](https://github.com/druewilding/druewilding.github.io/compare/v1.28.0...v1.29.0) (2026-12-24)
+
+
+### Features
+
+* Bring Byskilt back to the portfolio, with the town behind the sign ([#140](https://github.com/druewilding/druewilding.github.io/issues/140)) ([f3541f7](https://github.com/druewilding/druewilding.github.io/commit/f3541f7d33f20b8350aaba7204d99ed599be65fa))
+
+
+### Chores
+
+* Update @playwright/test to 1.66.1 ([#139](https://github.com/druewilding/druewilding.github.io/issues/139)) ([a91bc70](https://github.com/druewilding/druewilding.github.io/commit/a91bc709028700f46e425c2202eab6fbe6d5f249))
+
 ## [1.28.0](https://github.com/druewilding/druewilding.github.io/compare/v1.27.0...v1.28.0) (2026-12-18)
 
 
