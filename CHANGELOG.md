@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.32.0](https://github.com/druewilding/druewilding.github.io/compare/v1.31.0...v1.32.0) (2026-12-26)
+
+
+### Features
+
+* Show the finished Nyhavn street on the portfolio ([#150](https://github.com/druewilding/druewilding.github.io/issues/150)) ([7f772ab](https://github.com/druewilding/druewilding.github.io/commit/7f772abb1e3bb559629f3d88a90f83abe2e7e12b))
+
 ## [1.31.0](https://github.com/druewilding/druewilding.github.io/compare/v1.30.1...v1.31.0) (2026-12-26)
 
 
