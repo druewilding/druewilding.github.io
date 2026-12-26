@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.31.0](https://github.com/druewilding/druewilding.github.io/compare/v1.30.1...v1.31.0) (2026-12-26)
+
+
+### Features
+
+* Show the new Nyhavn houses on the portfolio ([#148](https://github.com/druewilding/druewilding.github.io/issues/148)) ([934e7f1](https://github.com/druewilding/druewilding.github.io/commit/934e7f1aed1b3bf77f537d1811b32917e2a01e2b))
+
 ## [1.30.1](https://github.com/druewilding/druewilding.github.io/compare/v1.30.0...v1.30.1) (2026-12-26)
 
 
