@@ -10,8 +10,8 @@ name: Deploy please
 # Name main to deploy it as it is, without a release, e.g. to put a new post
 # live before tooting about it. The next release includes it anyway.
 #
-# It builds with GitHub's own Jekyll build (Jekyll 3.10 and the plugins GitHub
-# Pages allows), the same as GitHub Pages used to build the site from main.
+# It builds with the gems in Gemfile.lock, so the live site uses the same Jekyll
+# as npm run dev and the tests.
 #
 # The steps are shared: https://github.com/druewilding/workflows
 

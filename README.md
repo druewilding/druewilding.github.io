@@ -46,7 +46,7 @@ Visit http://localhost:4000
 
 `npm test` builds the site and runs the Playwright tests in `test/` against it, on port 4100 so it doesn't clash with `npm run dev`. The first time, install the browser with `npx playwright install chromium`. They check the home page, the blog, the feed and the 404 page, and that the main pages have no JavaScript errors or broken links. Links to projects in `_data/projects.yml` are skipped, since those live in their own repos.
 
-The live site is built with GitHub's own Jekyll build, which uses an older Jekyll (3.10) and only these plugins: jekyll-paginate, jekyll-seo-tag and jekyll-feed. Anything else has to be plain Liquid.
+The live site is built with the gems in `Gemfile.lock`, so it uses the same Jekyll and plugins as `npm run dev` and the tests.
 
 ## Releasing
 
@@ -113,7 +113,7 @@ Fenced code blocks get syntax highlighting in today's colours. Name the language
 
 ### Tags and series
 
-- **New tag:** add it to `_data/tags.yml`, then copy a page in `blog/tag/` and change the slug. GitHub Pages can't generate tag pages by itself.
+- **New tag:** add it to `_data/tags.yml`, then copy a page in `blog/tag/` and change the slug. Jekyll doesn't generate tag pages by itself.
 - **New series:** add it to `_data/series.yml`, then make its page by copying `blog/cucumber/index.html`.
 
 ## The homepage

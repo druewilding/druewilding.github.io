@@ -3,7 +3,7 @@
   Shown when there are at least four entries. Front matter options:
     toc: false      no list
     toc_depth: 3    include the ### sub-sections too
-  Plain Liquid (GitHub Pages can't run plugins), so it splits the rendered
+  Plain Liquid rather than a plugin, so it splits the rendered
   HTML on '<h' and reads each heading's level, id and text.
 {% endcomment %}
 {% assign toc_depth = page.toc_depth | default: 2 %}
