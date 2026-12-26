@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.30.1](https://github.com/druewilding/druewilding.github.io/compare/v1.30.0...v1.30.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* Build the live site with the same Jekyll as the tests ([#146](https://github.com/druewilding/druewilding.github.io/issues/146)) ([15a44dd](https://github.com/druewilding/druewilding.github.io/commit/15a44ddf83a184dc9153d7423fd4b7c1521e007e))
+
 ## [1.30.0](https://github.com/druewilding/druewilding.github.io/compare/v1.29.0...v1.30.0) (2026-12-26)
 
 
