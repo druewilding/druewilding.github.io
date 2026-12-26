@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.30.0](https://github.com/druewilding/druewilding.github.io/compare/v1.29.0...v1.30.0) (2026-12-26)
+
+
+### Features
+
+* Show the redesigned KnitThis on the portfolio ([#142](https://github.com/druewilding/druewilding.github.io/issues/142)) ([317fdfd](https://github.com/druewilding/druewilding.github.io/commit/317fdfd78a399fcb878e457e534593b0c53a19ae))
+
 ## [1.29.0](https://github.com/druewilding/druewilding.github.io/compare/v1.28.0...v1.29.0) (2026-12-24)
 
 
