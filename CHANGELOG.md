@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.30.0](https://github.com/druewilding/druewilding.github.io/compare/v1.29.0...v1.30.0) (2026-12-26)
+
+
+### Features
+
+* Show the redesigned KnitThis on the portfolio ([#142](https://github.com/druewilding/druewilding.github.io/issues/142)) ([317fdfd](https://github.com/druewilding/druewilding.github.io/commit/317fdfd78a399fcb878e457e534593b0c53a19ae))
+* Show the redesigned Pride Flags on the portfolio ([#144](https://github.com/druewilding/druewilding.github.io/issues/144)) ([6aac71e](https://github.com/druewilding/druewilding.github.io/commit/6aac71e18d372579d8cd15696bb3e2c71cb00c9c))
+
 ## [1.29.0](https://github.com/druewilding/druewilding.github.io/compare/v1.28.0...v1.29.0) (2026-12-24)
 
 
