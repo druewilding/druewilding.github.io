@@ -1,4 +1,5 @@
 .jekyll-cache
+_drafts
 _site
 node_modules
 test-results

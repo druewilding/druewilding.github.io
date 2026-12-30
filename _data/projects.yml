@@ -14,21 +14,21 @@
 
 - group: Useful things
   projects:
+    - title: Tuppence
+      url: "https://tuppence.druewilding.com/"
+      image: tuppence.jpg
+      size: feature
+      kicker: A money tracker on your own server
+      description: "Keeps count of your accounts, spending and savings, and helps you plan until payday. Connect your bank, then ask Claude or another AI app what's safe to spend. It's free and open source, and you host it yourself."
+      note: looks after my pennies
+      cta: Meet Tuppence
     - title: dayglow
       url: /dayglow/
       image: dayglow.jpg
-      size: feature
-      kicker: A dashboard for a second screen
-      description: "The time, the weather, your calendar and pull requests, on frosted glass over a slowly drifting aurora in the colour of the day. Add the widgets you want and arrange them how you like. Everything stays in your browser."
+      size: two-thirds
+      description: "A dashboard for a second screen: the time, the weather, your calendar and pull requests, on frosted glass over a slowly drifting aurora in the colour of the day. Add the widgets you want and arrange them how you like. Everything stays in your browser."
       note: "it's on my desk at work"
       post: dayglow
-    - title: Planetarium
-      url: /planetarium/
-      image: planetarium.jpg
-      size: two-thirds
-      description: "The sky as it is right now, wherever you are, over the real skyline. Point your phone at the sky to learn what you're looking at, lift off into orbit, stand on the Moon or ride the ISS."
-      note: look up!
-      post: a-smile-in-the-sky
     - title: KnitThis
       url: /knitthis/
       image: knitthis.jpg
@@ -37,13 +37,15 @@
     - title: Learn Toki Pona
       url: /toki-pona/
       image: toki-pona.jpg
-      size: wide
+      size: third
       description: "Flashcards for Toki Pona, the language of good, written in sitelen pona: 137 words, a small chapter at a time. It works offline, and the same course is on Lexicommons."
-    - title: Det Danske Alfabet
-      url: "https://rvedotrc.github.io/det-danske-alfabet/"
-      image: det-danske-alfabet.jpg
-      size: wide
-      description: Type a letter and hear it in Danish, in three different voices. Kept alive by Rachel Evans.
+    - title: Planetarium
+      url: /planetarium/
+      image: planetarium.jpg
+      size: two-thirds
+      description: "The sky as it is right now, wherever you are, over the real skyline. Point your phone at the sky to learn what you're looking at, lift off into orbit, stand on the Moon or ride the ISS."
+      note: look up!
+      post: a-smile-in-the-sky
 
 - group: Tools
   projects:
@@ -80,11 +82,14 @@
     - title: Byskilt
       url: /byskilt/
       image: byskilt.jpg
-      size: feature
-      kicker: The town behind the sign
+      size: two-thirds
       description: "The sign that welcomes you to Danish towns, with a whole 3D town hidden behind the silhouette. Go through it, look around or ride a bike, in any season, by day or night. More than 100 real towns have their own sights to find."
       note: come on in!
-      cta: Enter town
+    - title: Det Danske Alfabet
+      url: "https://rvedotrc.github.io/det-danske-alfabet/"
+      image: det-danske-alfabet.jpg
+      size: third
+      description: Type a letter and hear it in Danish, in three different voices. Kept alive by Rachel Evans.
     - title: Chess Variants
       url: /chess/
       image: chess.jpg
