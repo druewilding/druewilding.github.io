@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.33.0](https://github.com/druewilding/druewilding.github.io/compare/v1.32.0...v1.33.0) (2026-12-31)
+
+
+### Features
+
+* Add a blog post about Tuppence, my self-hosted money tracker ([#153](https://github.com/druewilding/druewilding.github.io/issues/153)) ([40f545f](https://github.com/druewilding/druewilding.github.io/commit/40f545fe7db04ecf03a4d23bf65828bc8e25bbc1))
+* Add Tuppence to the portfolio ([#152](https://github.com/druewilding/druewilding.github.io/issues/152)) ([bbddaa9](https://github.com/druewilding/druewilding.github.io/commit/bbddaa9b14490705ac4ccc3b2c1e8ae97bacea7f))
+* Link the Tuppence blog post to its Mastodon thread ([#154](https://github.com/druewilding/druewilding.github.io/issues/154)) ([0707765](https://github.com/druewilding/druewilding.github.io/commit/07077657daeb46a5c509c2cf880da5bb8ed8ae57))
+
 ## [1.32.0](https://github.com/druewilding/druewilding.github.io/compare/v1.31.0...v1.32.0) (2026-12-26)
 
 
