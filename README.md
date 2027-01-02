@@ -111,10 +111,12 @@ An image on a line of its own goes a little wider than the text.
 
 Posts can have real [klods charts](https://www.druewilding.com/klods/docs/#charts). Each one is a file in `_includes/klods-charts/`, with the klods-js code that made it in a comment at the top. To add one, run its code, and save what `.toString()` gives you. Then put it in the post:
 
-    <div class="post-chart">
-    <p class="post-chart__title">Books read each month</p>
+    <figure class="post-chart">
+    <figcaption class="post-chart__title">Books read each month</figcaption>
     {% include klods-charts/books.html %}
-    </div>
+    </figure>
+
+RSS readers don't have the CSS that charts need, so `_plugins/feed-charts.rb` turns each one into a link to the post in the feed.
 
 ### Code
 

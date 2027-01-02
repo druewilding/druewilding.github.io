@@ -818,6 +818,7 @@ a:hover {
 
 /* A klods chart in a post. Its lists aren't the post's own */
 .prose .post-chart {
+  margin-inline: 0;
   padding: 1.25rem;
   background: var(--klods-color-surface);
   border-radius: var(--klods-radius-lg);
@@ -909,6 +910,7 @@ kbd {
    scrolls, so that changing tabs doesn't move the rest of the post */
 .code-tabs {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   min-width: 0;
 }

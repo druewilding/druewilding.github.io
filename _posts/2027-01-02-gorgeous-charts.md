@@ -10,10 +10,10 @@ toc_depth: 3
 
 I use [Chart.js](https://www.chartjs.org/) for projects at my day job, and i thought it was the only way to make good charts. I didn't realise how much you can do with just HTML, CSS and SVG.
 
-<div class="post-chart">
-<p class="post-chart__title">Cups of tea and coffee</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Cups of tea and coffee</figcaption>
 {% include klods-charts/cups.html %}
-</div>
+</figure>
 
 This isn't a picture. It's a real chart, and you can point at a column to see how many cups it was. It's made with [klods](/klods/), my tiny component library, with no chart library behind it, and no JavaScript running in your browser to draw it.
 
@@ -43,10 +43,10 @@ It's really important to me that Tuppence's numbers stay on Tuppence's own serve
 
 Here's a whole chart:
 
-<div class="post-chart">
-<p class="post-chart__title">Books read each month</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Books read each month</figcaption>
 {% include klods-charts/books.html %}
-</div>
+</figure>
 
 And here's all of the code for it:
 
@@ -94,52 +94,52 @@ That's it! You don't have to say how big it is, which numbers go up the side, or
 
 You've already seen plain columns, and columns side by side. They can also go below zero, for the months when things don't go to plan:
 
-<div class="post-chart">
-<p class="post-chart__title">Saved each month</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Saved each month</figcaption>
 {% include klods-charts/saved.html %}
-</div>
+</figure>
 
 ### Lines
 
 A line can change colour when it goes below zero, too:
 
-<div class="post-chart">
-<p class="post-chart__title">Temperature in the garden</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Temperature in the garden</figcaption>
 {% include klods-charts/winter.html %}
-</div>
+</figure>
 
 Two lines together are great for comparing trends:
 
-<div class="post-chart">
-<p class="post-chart__title">Spending in June, compared with a typical month</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Spending in June, compared with a typical month</figcaption>
 {% include klods-charts/trend.html %}
-</div>
+</figure>
 
 ### Sparklines
 
 These are tiny lines that go beside a number, to show which way it's heading:
 
-<div class="post-chart">
+<figure class="post-chart">
 {% include klods-charts/sparklines.html %}
-</div>
+</figure>
 
 ### Donuts
 
 A donut shows how a whole is shared out. The list beside it says the same in words, and moves underneath when there isn't enough room:
 
-<div class="post-chart">
-<p class="post-chart__title">A yarn stash</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">A yarn stash</figcaption>
 {% include klods-charts/yarn.html %}
-</div>
+</figure>
 
 ### Bars
 
 Bars are good for comparing things with longer names. The little mark on each one shows what's usual, so you can see straight away that there's been a lot of eating out:
 
-<div class="post-chart">
-<p class="post-chart__title">Spending, compared with a typical month</p>
+<figure class="post-chart">
+<figcaption class="post-chart__title">Spending, compared with a typical month</figcaption>
 {% include klods-charts/budget.html %}
-</div>
+</figure>
 
 ## What you get for free
 

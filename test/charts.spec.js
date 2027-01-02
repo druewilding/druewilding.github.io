@@ -23,4 +23,18 @@ test.describe("charts", () => {
     await expect(page.getByRole("tab", { name: "HTML" })).toBeFocused();
     await expect(code).toContainText('<div class="klods-chart klods-column-chart">');
   });
+
+  test("are links in the feed", async ({ request }) => {
+    const feed = await (await request.get("/feed.xml")).text();
+    expect(feed).toContain(`${POST}">See this chart on my site: Books read each month</a>`);
+    expect(feed).not.toContain('<figure class="post-chart">');
+  });
+
+  test("keeps long code inside its box without JavaScript", async ({ browser }) => {
+    const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 390, height: 800 } });
+    await page.goto(POST);
+    await expect(page.locator(".code-tabs pre")).toHaveCount(3);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+    await page.close();
+  });
 });
