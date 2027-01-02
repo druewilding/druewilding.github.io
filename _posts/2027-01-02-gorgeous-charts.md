@@ -27,7 +27,7 @@ It started with [Tuppence](/2026/12/31/tuppence.html), my self-hosted money trac
 
 <p align="center"><em>This month so far, compared with a typical month</em></p>
 
-The solid line is what i've spent so far in a month, and the dashed one is where i'd usually be. I've never seen this about my money before, and i'm sure it will motivate me to stay on track.
+The solid line is what i've spent so far in a month, and the dashed one is where i'd usually be. I've never seen my spending visualised like this before, and i'm sure it will motivate me to stay on track.
 
 There are charts all over Tuppence now, from tiny lines beside each account to a big donut of the plan until payday:
 
@@ -38,8 +38,6 @@ There are charts all over Tuppence now, from tiny lines beside each account to a
 ### My numbers stay at home
 
 It's really important to me that Tuppence's numbers stay on Tuppence's own server. The server draws the charts itself, and the pages load nothing from any other site. So there's no chart service that gets to see what i spend, and no data gets leaked along the way.
-
-(If you choose to [connect an AI app](/2026/12/31/tuppence.html#ai-apps-have-to-ask), it does see what it looks up. The charts don't need one.)
 
 ## A few lines of code
 
@@ -88,9 +86,7 @@ column_chart({
 
 </div>
 
-That's it! You don't have to say how big it is, which numbers go up the side, or what colour anything should be. Ruby is just as short, and the HTML is what they both make for you.
-
-That's the only code in this post, because i'd rather show you the charts. The code for all of them is in [the docs](/klods/docs/#charts).
+That's it! You don't have to say how big it is, which numbers go up the side, or what colour anything should be. Ruby is just as short as TypeScript, and the HTML is what they both generate for you.
 
 ## All the charts
 
@@ -112,7 +108,7 @@ A line can change colour when it goes below zero, too:
 {% include klods-charts/winter.html %}
 </div>
 
-And here's my favourite one from Tuppence again, this time as a real chart. The line goes up in steps, because it's a total that only changes when you spend something:
+Two lines together are great for comparing trends:
 
 <div class="post-chart">
 <p class="post-chart__title">Spending in June, compared with a typical month</p>
@@ -162,9 +158,9 @@ A few little things that were fun to solve:
 
 ## Tuppence made klods better
 
-Tuppence got its charts first, and they were its very own. When i [wrote about it](/2026/12/31/tuppence.html#new-ideas-for-klods) on New Year's Eve, "charts that work without any JavaScript" was at the top of my list of ideas for klods. The next day, they moved in.
+Tuppence got its charts first, and they were its very own. "Charts that work without any JavaScript" was at the top of my list of ideas for klods when i [wrote about it](/2026/12/31/tuppence.html#new-ideas-for-klods) on New Year's Eve. The next day, they moved in.
 
-Then Tuppence could throw its own ones away. Its CSS for charts went from 650 lines to 187, and none of the lines that are left draw a chart. The charts didn't change much. There just aren't two copies of everything any more, and now anyone can use them.
+Then Tuppence could throw its own ones away. Its CSS for charts went from 650 lines to 187, and none of the lines that are left draw a chart. The charts look much the same, but now anyone can use them.
 
 So Tuppence has made klods better, in the same way as [my other sites](/2026/11/21/building-with-bricks.html#improving-klods-by-using-it) did before it. Klods grows out of real things that i need.
 
@@ -174,6 +170,6 @@ So Tuppence has made klods better, in the same way as [my other sites](/2026/11/
 - **For JavaScript and TypeScript:** [klods-css](https://www.npmjs.com/package/klods-css) and [klods-js](https://www.npmjs.com/package/klods-js)
 - **For Ruby:** [klods-ruby](https://rubygems.org/gems/klods-ruby)
 
-They're made for small, everyday charts. If you need zooming, scatter plots or thousands of points, a real chart library is still the way to go.
+They're made for small, everyday charts. If you need zooming, scatter plots or thousands of points, a dedicated chart library is still the way to go.
 
 What would you make a chart of? And is there a kind that you're missing? Let me know, or [open an issue](https://github.com/druewilding/klods/issues).

@@ -831,6 +831,13 @@ a:hover {
   margin-top: 0;
 }
 
+/* Sparklines in a list line up, however wide the numbers beside them are */
+.post-chart .klods-list .klods-cluster {
+  display: grid;
+  grid-template-columns: auto 4.5ch;
+  text-align: right;
+}
+
 .post-chart__title {
   margin-block: 0 1rem;
   font-weight: 600;
