@@ -6,6 +6,7 @@ image: https://www.druewilding.com/assets/images/gorgeous-charts/og-image.jpg
 tags: [creative-coding]
 series: klods
 toc_depth: 3
+mastodon: https://tech.lgbt/@druewilding/117891926340845064
 ---
 
 I use [Chart.js](https://www.chartjs.org/) for projects at my day job, and i thought it was the only way to make good charts. I didn't realise how much you can do with just HTML, CSS and SVG.
