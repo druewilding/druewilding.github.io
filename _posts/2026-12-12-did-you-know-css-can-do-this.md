@@ -4,6 +4,7 @@ title: "Did you know CSS can do this?"
 description: Paint soft, colourful backgrounds by looking at them, then copy the CSS. Gradient Painter and Fancy Gradients, all grown up and working together.
 image: https://www.druewilding.com/assets/images/did-you-know-css-can-do-this/og-image.jpg
 tags: [creative-coding]
+series: klods
 mastodon: https://tech.lgbt/@druewilding/117773467090232808
 ---
 

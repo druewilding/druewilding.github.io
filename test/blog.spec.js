@@ -20,6 +20,14 @@ test.describe("blog", () => {
     expect(await page.locator(".post-card").count()).toBeGreaterThan(1);
   });
 
+  test("goes from the klods tile on the homepage to the klods series", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("link", { name: "Read about klods" }).click();
+
+    await expect(page.getByRole("heading", { level: 1, name: "Building with klods" })).toBeVisible();
+    expect(await page.locator(".post-card").count()).toBeGreaterThan(1);
+  });
+
   test("has a feed with posts in it", async ({ request }) => {
     const response = await request.get("/feed.xml");
     expect(response.ok()).toBe(true);

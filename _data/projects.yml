@@ -7,7 +7,9 @@
 #   kicker:       -> a small line above the title
 #   note:         -> a handwritten note on the tile (keep it short)
 #   post:         -> a blog post's slug, linked from the tile ("Read the blog post")
-#   cta:          -> a feature tile's button when it has no post (default "Play it")
+#   series:       -> a blog series' slug from _data/series.yml, linked from the
+#                    tile instead of a post ("Read about klods")
+#   cta:          -> a feature tile's button when it has no post or series (default "Play it")
 #   hidden: true  -> leaves it off the homepage, but keeps it here for later
 # Tip: a group looks tidiest when its tiles fill rows of four
 # (a wide tile counts as two).
@@ -63,7 +65,7 @@
       size: two-thirds
       description: A tiny, themeable component library for HTML, CSS and JavaScript, with a Ruby gem too. Buttons, forms, chat bubbles and charts snap together like lego.
       note: this site is built with it!
-      post: building-with-bricks
+      series: klods
     - title: planetarium-labels
       url: "https://github.com/druewilding/planetarium-labels"
       image: planetarium-labels.jpg

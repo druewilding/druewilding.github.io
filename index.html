@@ -35,11 +35,12 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
     {% for project in group.projects %}
       {% if project.hidden %}{% continue %}{% endif %}
       {% capture tile_classes %}tile{% if project.size == 'wide' %} tile--wide{% endif %}{% if project.size == 'feature' %} tile--feature{% endif %}{% if project.size == 'two-thirds' %} tile--two-thirds{% endif %}{% if project.size == 'third' %} tile--third{% endif %}{% endcapture %}
-      {% assign tile_post = nil %}
-      {% if project.post %}{% for p in site.posts %}{% if p.slug == project.post %}{% assign tile_post = p %}{% endif %}{% endfor %}{% endif %}
-      {% comment %} A tile with a blog post can't be one big link (links can't
+      {% assign tile_read_url = nil %}
+      {% if project.post %}{% for p in site.posts %}{% if p.slug == project.post %}{% assign tile_read_url = p.url %}{% assign tile_read_label = "Read the blog post" %}{% endif %}{% endfor %}{% endif %}
+      {% if project.series %}{% assign tile_read_url = site.data.series[project.series].url %}{% assign tile_read_label = "Read about " | append: project.title %}{% endif %}
+      {% comment %} A tile with a blog post or series can't be one big link (links can't
       hold links), so its title link stretches over the tile instead {% endcomment %}
-      {% if tile_post %}<div class="{{ tile_classes }}">{% else %}<a class="{{ tile_classes }}" href="{{ project.url }}">{% endif %}
+      {% if tile_read_url %}<div class="{{ tile_classes }}">{% else %}<a class="{{ tile_classes }}" href="{{ project.url }}">{% endif %}
         <span class="tile__image">
           {% if project.live == 'daily' %}
             <span class="tile__live-colour"><span data-daily-hex>#??????</span></span>
@@ -49,13 +50,13 @@ image: https://www.druewilding.com/assets/images/og-image.jpg
         </span>
         <span class="tile__body">
           {% if project.kicker %}<span class="tile__kicker">{{ project.kicker }}</span>{% endif %}
-          <span class="tile__title">{% if tile_post %}<a class="tile__link" href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</span>
+          <span class="tile__title">{% if tile_read_url %}<a class="tile__link" href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</span>
           <span class="tile__desc">{{ project.description }}</span>
-          {% if project.size == 'feature' %}{% unless tile_post %}<span class="tile__cta">{{ project.cta | default: "Play it" }}</span>{% endunless %}{% endif %}
-          {% if tile_post %}<a class="tile__post" href="{{ tile_post.url | relative_url }}">Read the blog post</a>{% endif %}
+          {% if project.size == 'feature' %}{% unless tile_read_url %}<span class="tile__cta">{{ project.cta | default: "Play it" }}</span>{% endunless %}{% endif %}
+          {% if tile_read_url %}<a class="tile__post" href="{{ tile_read_url | relative_url }}">{{ tile_read_label }}</a>{% endif %}
         </span>
         {% if project.note %}<span class="tile__note hand">{{ project.note }}</span>{% endif %}
-      {% if tile_post %}</div>{% else %}</a>{% endif %}
+      {% if tile_read_url %}</div>{% else %}</a>{% endif %}
     {% endfor %}
   </div>
   </div>

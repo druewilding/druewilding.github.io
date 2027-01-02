@@ -1,5 +1,10 @@
 # Blog series. Posts join a series with `series: <slug>` in their front matter,
 # and are numbered by date, oldest first.
+klods:
+  name: Building with klods
+  short: Klods series
+  url: /blog/klods/
+  description: Klods is my tiny component library. These posts cover how i made it, and the sites and apps i've built with it.
 cucumber:
   name: The Cucumber series
   short: Cucumber series
