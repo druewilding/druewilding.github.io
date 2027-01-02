@@ -15,25 +15,25 @@ I use [Chart.js](https://www.chartjs.org/) for projects at my day job, and i tho
 {% include klods-charts/cups.html %}
 </div>
 
-That isn't a picture. It's a real chart, and you can point at a column to see how many cups it was. It's made with [klods](/klods/), my tiny component library, with no chart library behind it, and no JavaScript running in your browser to draw it.
+This isn't a picture. It's a real chart, and you can point at a column to see how many cups it was. It's made with [klods](/klods/), my tiny component library, with no chart library behind it, and no JavaScript running in your browser to draw it.
 
 The colours come from [Daily Color](/daily-color/), like the rest of this site, so the charts look different every day. All the numbers in this post are made up.
 
 ## Tuppence needed charts
 
-It started with [Tuppence](/2026/12/31/tuppence.html), my self-hosted money tracker. Lots of good charts was on my wish list from the very beginning, and this one is my favourite:
+It started with [Tuppence](/2026/12/31/tuppence.html), my self-hosted money tracker. I wanted it to have lots of good charts from the very beginning, and this one is my favourite:
 
 ![Tuppence's Trends page, with a chart called "This month so far". A solid green line climbs to €1,713 on 16 December, just under a dashed line for what's usual, which carries on to €2,445 at the end of the month](/assets/images/gorgeous-charts/trend.jpg)
 
 <p align="center"><em>This month so far, compared with a typical month</em></p>
 
-The solid line is what i've spent so far this month, and the dashed one is where i'd usually be. I've never seen this about my money before, and it will really motivate me to stay on track.
+The solid line is what i've spent so far in a month, and the dashed one is where i'd usually be. I've never seen this about my money before, and i'm sure it will motivate me to stay on track.
 
-There are charts all over Tuppence now, from tiny lines beside each account to a big donut of where the money went:
+There are charts all over Tuppence now, from tiny lines beside each account to a big donut of the plan until payday:
 
-![Three phones showing Tuppence. The home page, with a tiny line beside each account. The Categories page, with a donut chart of the €1,706.27 that went out in December 2026. And an account, with a line for its balance that jumps up every payday](/assets/images/gorgeous-charts/phones.jpg)
+![Three phones showing Tuppence. The home page, with a tiny line beside each account. A plan, with a donut chart of what the money is for, and €206.54 to spare. And the Trends page, with columns for the money in and out each month](/assets/images/gorgeous-charts/phones.jpg)
 
-<p align="center"><em>Big charts and tiny ones</em></p>
+<p align="center"><em>Big and small charts</em></p>
 
 ### My numbers stay at home
 
