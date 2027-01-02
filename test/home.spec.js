@@ -15,7 +15,7 @@ test.describe("home page", () => {
   test("shows the things i've made", async ({ page }) => {
     const made = page.locator("#made");
     await expect(made.getByRole("heading", { name: "Things i've made" })).toBeVisible();
-    await expect(made.getByRole("link", { name: /klods/ })).toBeVisible();
+    await expect(made.getByRole("link", { name: "klods", exact: true })).toBeVisible();
   });
 
   test("wears today's colour", async ({ page }) => {

@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 
 // The main pages: each should load without JavaScript errors, and every link
 // and image on it that points at this site should work.
-const PAGES = ["/", "/blog/", "/blog/cucumber/", "/colours/", "/cv/", "/cv/da/"];
+const PAGES = ["/", "/blog/", "/blog/klods/", "/blog/cucumber/", "/colours/", "/cv/", "/cv/da/"];
 
 // Projects like /klods/ live in their own repos and share the domain on GitHub
 // Pages, so they don't exist when this site runs locally

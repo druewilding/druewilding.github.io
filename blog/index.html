@@ -12,7 +12,7 @@ image: https://www.druewilding.com/assets/images/blog/og-image.jpg
   {% for post in paginator.posts %}
     {% if paginator.page == 1 and forloop.first %}
       {% include post-card.html post=post feature=true label="Newest" %}
-      {% include series-promo.html series="cucumber" %}
+      {% include series-promo.html series="klods" %}
     {% else %}
       {% include post-card.html post=post %}
     {% endif %}

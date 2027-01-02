@@ -4,6 +4,7 @@ title: "Building with bricks: my own CSS component library"
 description: How i made klods, a tiny set of HTML and CSS pieces that click together, and how my sites got better by using it
 image: https://www.druewilding.com/assets/images/building-with-bricks/og-image.jpg
 tags: [creative-coding]
+series: klods
 toc_depth: 3
 mastodon: https://tech.lgbt/@druewilding/117656038787299888
 ---
