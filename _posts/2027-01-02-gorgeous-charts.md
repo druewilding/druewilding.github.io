@@ -21,19 +21,19 @@ All the numbers in this post are made up.
 
 ## Tuppence needed charts
 
-It started with [Tuppence](/2026/12/31/tuppence.html), my self-hosted money tracker. I wanted it to have lots of good charts from the very beginning, and this one is my favourite:
+It started with [Tuppence](/2026/12/31/tuppence.html), my self-hosted money tracker. I wanted it to have lots of good charts from the very beginning. Now they're all over the place, from tiny lines beside each account to a big donut of the plan until payday:
+
+![Three phones showing Tuppence. The home page, with a tiny line beside each account. A plan, with a donut chart of what the money is for, and €206.54 to spare. And the Trends page, with columns for the money in and out each month](/assets/images/gorgeous-charts/phones.jpg)
+
+<p align="center"><em>Big and small charts</em></p>
+
+This one is my favourite:
 
 ![Tuppence's Trends page, with a chart called "This month so far". A solid green line climbs to €1,713 on 16 December, just under a dashed line for what's usual, which carries on to €2,445 at the end of the month](/assets/images/gorgeous-charts/trend.jpg)
 
 <p align="center"><em>This month so far, compared with a typical month</em></p>
 
 The solid line is what i've spent so far in a month, and the dashed one is where i'd usually be. I've never seen my spending visualised like this before, and i'm sure it will motivate me to stay on track.
-
-There are charts all over Tuppence now, from tiny lines beside each account to a big donut of the plan until payday:
-
-![Three phones showing Tuppence. The home page, with a tiny line beside each account. A plan, with a donut chart of what the money is for, and €206.54 to spare. And the Trends page, with columns for the money in and out each month](/assets/images/gorgeous-charts/phones.jpg)
-
-<p align="center"><em>Big and small charts</em></p>
 
 ### My numbers stay at home
 
