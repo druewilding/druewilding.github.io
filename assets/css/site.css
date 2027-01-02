@@ -1422,21 +1422,6 @@ kbd {
   }
 }
 
-.series-next__done {
-  margin: 0;
-  padding: 1rem 1.25rem;
-  border: 2px dashed var(--drue-secondary);
-  border-radius: var(--klods-radius-lg);
-  font-family: var(--font-hand);
-  font-size: 1.35rem;
-  color: var(--drue-secondary);
-  text-align: center;
-}
-
-.series-next__done a {
-  color: inherit;
-}
-
 /* "In this post": a folded box at the top on smaller screens, and a sticky
    list in the right-hand margin when there's room */
 .prose h2[id],
