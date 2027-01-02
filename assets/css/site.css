@@ -816,6 +816,33 @@ a:hover {
   color: var(--klods-color-accent);
 }
 
+/* A klods chart in a post. Its lists aren't the post's own */
+.prose .post-chart {
+  padding: 1.25rem;
+  background: var(--klods-color-surface);
+  border-radius: var(--klods-radius-lg);
+}
+
+.prose .post-chart ul {
+  padding-left: 0;
+}
+
+.prose .post-chart li + li {
+  margin-top: 0;
+}
+
+.post-chart__title {
+  margin-block: 0 1rem;
+  font-weight: 600;
+}
+
+@media (min-width: 56rem) {
+  .prose .post-chart {
+    margin-inline: -2rem;
+    padding: 1.5rem 2rem;
+  }
+}
+
 .prose hr {
   border: 0;
   height: 6px;

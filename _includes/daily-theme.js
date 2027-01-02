@@ -10,6 +10,7 @@
 //   - accent:    same hue + chroma, lightness moved only as far as needed for 4.5:1
 //   - secondary: the complementary hue (+180°), same contrast rule
 //   - neutrals:  faintly tinted with today's hue (plain greys on grey days)
+//   - charts:    the accent, its opposite, and four more from round the wheel
 //
 // Add ?date=YYYY-MM-DD to any URL to see another day. Like a dice roll, it
 // lasts for the rest of the visit, until "back to today".
@@ -77,7 +78,91 @@
     Object.assign(light, codeColours(ok(0.962, tint * 0.2, H), light.fg, H, codeC, tint, 0.6));
     Object.assign(dark, codeColours(ok(0.15, tint * 0.14, H), dark.fg, H, codeC, tint, 0.72));
 
+    Object.assign(light, chartColours(light, H, C, [0.36, 0.42, 0.48, 0.54, 0.6, 0.64]));
+    Object.assign(dark, chartColours(dark, H, C, [0.55, 0.62, 0.69, 0.76, 0.83, 0.9]));
+
     return { hex: hex, hero: hero, light: light, dark: dark };
+  }
+
+  // Chart colours: the accent first, then its opposite, then whichever hue and
+  // lightness are easiest to tell from the ones before. In a donut, each colour
+  // touches the one before it, and the last one touches the first, so those
+  // have to differ for people who are red-green colour blind too. Each one has
+  // at least 3:1 contrast with what's behind it. There are six: klods has room
+  // for a seventh, but it would be too hard to tell apart on some days.
+  function chartColours(scheme, H, C, lightnesses) {
+    var chroma = Math.min(Math.max(C, 0.13), 0.19);
+    var chosen = [scheme.accent];
+    var seen = [asSeen(scheme.accent)];
+    while (chosen.length < 6) {
+      var best = { score: -1 };
+      (chosen.length === 1 ? [180] : [60, 90, 120, 150, 180, 210, 240, 270, 300]).forEach(function (turn) {
+        lightnesses.forEach(function (l) {
+          var hex = DailyColor.readableOn({ l: l, c: chroma, h: (H + turn) % 360 }, scheme.surface, 3);
+          var eyes = asSeen(hex);
+          var score = Math.min.apply(
+            null,
+            seen.map(function (other, i) {
+              if (i > 0 && i < seen.length - 1) return distance(eyes[0], other[0]) / 0.12;
+              return Math.min(
+                distance(eyes[0], other[0]) / 0.15,
+                distance(eyes[1], other[1]) / 0.08,
+                distance(eyes[2], other[2]) / 0.08
+              );
+            })
+          );
+          if (score > best.score) best = { score: score, hex: hex, eyes: eyes };
+        });
+      });
+      chosen.push(best.hex);
+      seen.push(best.eyes);
+    }
+    var colours = {};
+    chosen.forEach(function (hex, i) {
+      colours["chart-" + (i + 1)] = hex;
+    });
+    return colours;
+  }
+
+  // A colour in OKLab, as it looks with full colour vision, without red cones
+  // and without green ones (Machado, Oliveira and Fernandes, 2009)
+  function asSeen(hex) {
+    var rgb = [1, 3, 5].map(function (i) {
+      var v = parseInt(hex.slice(i, i + 2), 16) / 255;
+      return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return [
+      rgb,
+      mix(rgb, [0.152286, 1.052583, -0.204868, 0.114503, 0.786281, 0.099216, -0.003882, -0.048116, 1.051998]),
+      mix(rgb, [0.367322, 0.860646, -0.227968, 0.280085, 0.672501, 0.047413, -0.01182, 0.04294, 0.968881]),
+    ].map(function (c) {
+      var light = c.map(function (v) {
+        return Math.min(1, Math.max(0, v));
+      });
+      var lms = mix(
+        light,
+        [
+          0.4122214708, 0.5363325363, 0.0514459929, 0.2119034982, 0.6806995451, 0.1073969566, 0.0883024619,
+          0.2817188376, 0.6299787005,
+        ]
+      ).map(Math.cbrt);
+      return mix(
+        lms,
+        [
+          0.2104542553, 0.793617785, -0.0040720468, 1.9779984951, -2.428592205, 0.4505937099, 0.0259040371,
+          0.7827717662, -0.808675766,
+        ]
+      );
+    });
+  }
+  // Three numbers times a 3×3 matrix
+  function mix(v, m) {
+    return [0, 3, 6].map(function (row) {
+      return m[row] * v[0] + m[row + 1] * v[1] + m[row + 2] * v[2];
+    });
+  }
+  function distance(a, b) {
+    return Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
   }
 
   // Code highlighting: six hues spaced evenly round the colour wheel, starting
@@ -119,6 +204,9 @@
   };
   ["bg", "fg", "keyword", "title", "number", "string", "type", "attr", "tag", "comment"].forEach(function (k) {
     TOKENS["code-" + k] = "--klods-code-" + k;
+  });
+  [1, 2, 3, 4, 5, 6].forEach(function (n) {
+    TOKENS["chart-" + n] = "--klods-chart-" + n;
   });
   function decls(s) {
     return Object.keys(s)
@@ -276,6 +364,7 @@
     // For the colour calendar: any day's colour, and black or white to go on it
     colourFor: getDailyColor,
     inkFor: bestInk,
+    schemeFor: dailyScheme,
     shuffle: function () {
       var hex = randomHex();
       writeChoice(hex);
