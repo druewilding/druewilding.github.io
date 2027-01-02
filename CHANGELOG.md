@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.34.0](https://github.com/druewilding/druewilding.github.io/compare/v1.33.0...v1.34.0) (2027-01-02)
+
+
+### Features
+
+* Add a blog post about klods' charts ([#158](https://github.com/druewilding/druewilding.github.io/issues/158)) ([cbf6345](https://github.com/druewilding/druewilding.github.io/commit/cbf63459c04ffc53b43d51eaa2b4733613220293))
+* Add a series about building with klods ([#157](https://github.com/druewilding/druewilding.github.io/issues/157)) ([522cd79](https://github.com/druewilding/druewilding.github.io/commit/522cd79b2231df2764c984987307d6cf36694479))
+* Show off klods' charts, chat and buttons in the portfolio ([#156](https://github.com/druewilding/druewilding.github.io/issues/156)) ([9aaa061](https://github.com/druewilding/druewilding.github.io/commit/9aaa061c83bf725761b0c2507c6c4bcf6f83fb18))
+
+
+### Documentation
+
+* Link the charts post to its Mastodon thread ([#159](https://github.com/druewilding/druewilding.github.io/issues/159)) ([44646ae](https://github.com/druewilding/druewilding.github.io/commit/44646aea104bc1a14d5780823b552bdceaaecc85))
+
 ## [1.33.0](https://github.com/druewilding/druewilding.github.io/compare/v1.32.0...v1.33.0) (2026-12-31)
 
 
