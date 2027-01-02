@@ -1,0 +1,17 @@
+{% comment %}
+Made with klods-js 4.6.1:
+
+const items = [
+  { label: "Merino", value: 18, amount: "18 balls" },
+  { label: "Cotton", value: 12, amount: "12 balls" },
+  { label: "Sock yarn", value: 9, amount: "9 balls" },
+  { label: "Mohair", value: 5, amount: "5 balls" },
+  { label: "Alpaca", value: 4, amount: "4 balls" },
+];
+
+chartPair([
+  donut({ items }, stat({ label: "Altogether" }, "48 balls")),
+  chartList({ items }),
+])
+{% endcomment %}
+<div class="klods-chart-pair"><div class="klods-donut"><svg viewBox="0 0 200 200" aria-hidden="true" class="klods-donut__ring"><path class="klods-donut__slice klods-chart-color-1" d="M 100 16 A 84 84 0 0 1 160.871 157.886"><title>Merino: 18 balls (38%)</title></path><path class="klods-donut__slice klods-chart-color-2" d="M 159.397 159.397 A 84 84 0 0 1 42.114 160.871"><title>Cotton: 12 balls (25%)</title></path><path class="klods-donut__slice klods-chart-color-3" d="M 40.603 159.397 A 84 84 0 0 1 21.611 69.815"><title>Sock yarn: 9 balls (19%)</title></path><path class="klods-donut__slice klods-chart-color-4" d="M 22.394 67.855 A 84 84 0 0 1 56.185 28.332"><title>Mohair: 5 balls (10%)</title></path><path class="klods-donut__slice klods-chart-color-5" d="M 58 27.254 A 84 84 0 0 1 97.889 16.027"><title>Alpaca: 4 balls (8%)</title></path></svg><div class="klods-donut__middle"><div class="klods-stat"><span class="klods-stat__label">Altogether</span><span class="klods-stat__value">48 balls</span></div></div></div><ul class="klods-chart-list"><li><div class="klods-chart-list__row"><span class="klods-chart-list__key klods-chart-color-1"></span><span class="klods-chart-list__label"><span class="klods-chart-list__name">Merino</span></span><span class="klods-chart-list__amount">18 balls</span></div></li><li><div class="klods-chart-list__row"><span class="klods-chart-list__key klods-chart-color-2"></span><span class="klods-chart-list__label"><span class="klods-chart-list__name">Cotton</span></span><span class="klods-chart-list__amount">12 balls</span></div></li><li><div class="klods-chart-list__row"><span class="klods-chart-list__key klods-chart-color-3"></span><span class="klods-chart-list__label"><span class="klods-chart-list__name">Sock yarn</span></span><span class="klods-chart-list__amount">9 balls</span></div></li><li><div class="klods-chart-list__row"><span class="klods-chart-list__key klods-chart-color-4"></span><span class="klods-chart-list__label"><span class="klods-chart-list__name">Mohair</span></span><span class="klods-chart-list__amount">5 balls</span></div></li><li><div class="klods-chart-list__row"><span class="klods-chart-list__key klods-chart-color-5"></span><span class="klods-chart-list__label"><span class="klods-chart-list__name">Alpaca</span></span><span class="klods-chart-list__amount">4 balls</span></div></li></ul></div>

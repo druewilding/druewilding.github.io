@@ -4,5 +4,6 @@ _site
 # Jekyll template files with complex Liquid syntax
 _layouts/*.html
 _includes/*.html
+_includes/klods-charts/*.html
 index.html
 blog/index.html

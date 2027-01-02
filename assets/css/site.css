@@ -816,6 +816,41 @@ a:hover {
   color: var(--klods-color-accent);
 }
 
+/* A klods chart in a post. Its lists aren't the post's own */
+.prose .post-chart {
+  margin-inline: 0;
+  padding: 1.25rem;
+  background: var(--klods-color-surface);
+  border-radius: var(--klods-radius-lg);
+}
+
+.prose .post-chart ul {
+  padding-left: 0;
+}
+
+.prose .post-chart li + li {
+  margin-top: 0;
+}
+
+/* Sparklines in a list line up, however wide the numbers beside them are */
+.post-chart .klods-list .klods-cluster {
+  display: grid;
+  grid-template-columns: auto 4.5ch;
+  text-align: right;
+}
+
+.post-chart__title {
+  margin-block: 0 1rem;
+  font-weight: 600;
+}
+
+@media (min-width: 56rem) {
+  .prose .post-chart {
+    margin-inline: -2rem;
+    padding: 1.5rem 2rem;
+  }
+}
+
 .prose hr {
   border: 0;
   height: 6px;
@@ -869,6 +904,38 @@ kbd {
   color: var(--klods-code-fg);
   border-radius: var(--klods-radius-md);
   border: 1px solid var(--klods-color-border);
+}
+
+/* The same code in a few languages (see assets/js/code-tabs.js). Long code
+   scrolls, so that changing tabs doesn't move the rest of the post */
+.code-tabs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  min-width: 0;
+}
+
+.code-tabs.klods-tabs {
+  display: block;
+}
+
+.code-tabs .klods-tabs__panel {
+  padding-top: 0.75rem;
+}
+
+.prose .code-tabs pre {
+  max-height: 17.5rem;
+  overflow-y: auto;
+}
+
+@media (min-width: 56rem) {
+  .prose .code-tabs {
+    margin-inline: -2rem;
+  }
+
+  .prose .code-tabs div.highlighter-rouge {
+    margin-inline: 0;
+  }
 }
 
 /* klods colours Rouge's token classes. Ruby :symbols look better as numbers
@@ -1362,21 +1429,6 @@ kbd {
     aspect-ratio: auto;
     min-height: 10rem;
   }
-}
-
-.series-next__done {
-  margin: 0;
-  padding: 1rem 1.25rem;
-  border: 2px dashed var(--drue-secondary);
-  border-radius: var(--klods-radius-lg);
-  font-family: var(--font-hand);
-  font-size: 1.35rem;
-  color: var(--drue-secondary);
-  text-align: center;
-}
-
-.series-next__done a {
-  color: inherit;
 }
 
 /* "In this post": a folded box at the top on smaller screens, and a sticky
