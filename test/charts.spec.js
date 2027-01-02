@@ -24,12 +24,20 @@ test.describe("charts", () => {
     await expect(code).toContainText('<div class="klods-chart klods-column-chart">');
   });
 
-  test("changes colour with the dice", async ({ page }) => {
+  test("only changes the colours of daily charts with the dice", async ({ page }) => {
     await page.goto(POST);
-    const slice = page.locator(".klods-donut__slice").first();
-    const before = await slice.evaluate((el) => getComputedStyle(el).stroke);
+    const colour = (chart) =>
+      chart
+        .locator(".klods-donut__slice")
+        .first()
+        .evaluate((el) => getComputedStyle(el).stroke);
+    const daily = page.locator(".daily-chart");
+    const normal = page.locator(".post-chart:not(.daily-chart)");
+    const before = { daily: await colour(daily), normal: await colour(normal) };
+    expect(before.normal).not.toBe(before.daily);
     await page.locator("[data-theme-shuffle]").first().click();
-    await expect.poll(() => slice.evaluate((el) => getComputedStyle(el).stroke)).not.toBe(before);
+    await expect.poll(() => colour(daily)).not.toBe(before.daily);
+    expect(await colour(normal)).toBe(before.normal);
   });
 
   test("has chart colours that can be told apart, every day for two years", async ({ page }) => {

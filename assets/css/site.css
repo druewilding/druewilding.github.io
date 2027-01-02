@@ -816,6 +816,17 @@ a:hover {
   color: var(--klods-color-accent);
 }
 
+/* Charts have klods' own colours, unless they're in here: then they get the
+   colours of the day, from _includes/daily-theme.js. */
+.daily-chart {
+  --klods-chart-1: var(--drue-chart-1);
+  --klods-chart-2: var(--drue-chart-2);
+  --klods-chart-3: var(--drue-chart-3);
+  --klods-chart-4: var(--drue-chart-4);
+  --klods-chart-5: var(--drue-chart-5);
+  --klods-chart-6: var(--drue-chart-6);
+}
+
 /* A klods chart in a post. Its lists aren't the post's own */
 .prose .post-chart {
   padding: 1.25rem;

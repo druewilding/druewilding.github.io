@@ -10,7 +10,8 @@
 //   - accent:    same hue + chroma, lightness moved only as far as needed for 4.5:1
 //   - secondary: the complementary hue (+180°), same contrast rule
 //   - neutrals:  faintly tinted with today's hue (plain greys on grey days)
-//   - charts:    the accent, its opposite, and four more from round the wheel
+//   - charts:    the accent, its opposite, and four more from round the wheel,
+//                only for charts in a .daily-chart (see site.css)
 //
 // Add ?date=YYYY-MM-DD to any URL to see another day. Like a dice roll, it
 // lasts for the rest of the visit, until "back to today".
@@ -206,7 +207,7 @@
     TOKENS["code-" + k] = "--klods-code-" + k;
   });
   [1, 2, 3, 4, 5, 6].forEach(function (n) {
-    TOKENS["chart-" + n] = "--klods-chart-" + n;
+    TOKENS["chart-" + n] = "--drue-chart-" + n;
   });
   function decls(s) {
     return Object.keys(s)
