@@ -90,7 +90,7 @@ column_chart({
 
 That's it! You don't have to say how big it is, which numbers go up the side, or what colour anything should be. Ruby is just as short, and the HTML is what they both make for you.
 
-That's nearly all of the code in this post, because i'd rather show you the charts. The code for all of them is in [the docs](/klods/docs/#charts).
+That's the only code in this post, because i'd rather show you the charts. The code for all of them is in [the docs](/klods/docs/#charts).
 
 ## All the charts
 
@@ -147,7 +147,7 @@ Bars are good for comparing things with longer names. The little mark on each on
 
 ## What you get for free
 
-- **Colours that go together.** All the charts so far are in klods' default colours. Every klods theme has its own set, and you can [choose your own](#your-own-colours), too.
+- **Colours that go together.** The charts here are in klods' default colours. Every klods theme has its own set, and you can choose your own, too.
 - **Words, not only pictures.** Columns, lines and bars are lists underneath, so a screen reader can read out every amount.
 - **Room for a small phone.** When it gets tight, the names of the months shrink to one letter, all together.
 - **Dark mode.** The charts follow your light or dark setting, like everything else in klods.
@@ -167,29 +167,6 @@ Tuppence got its charts first, and they were its very own. When i [wrote about i
 Then Tuppence could throw its own ones away. Its CSS for charts went from 650 lines to 187, and none of the lines that are left draw a chart. The charts didn't change much. There just aren't two copies of everything any more, and now anyone can use them.
 
 So Tuppence has made klods better, in the same way as [my other sites](/2026/11/21/building-with-bricks.html#improving-klods-by-using-it) did before it. Klods grows out of real things that i need.
-
-## Your own colours
-
-Here's the yarn stash again, but this time the colours come from [Daily Color](/daily-color/), like the rest of this site:
-
-<div class="post-chart daily-chart">
-<p class="post-chart__title">The same yarn stash, in the colours of the day</p>
-{% include klods-charts/yarn.html %}
-</div>
-
-The chart itself is exactly the same. Each colour is a CSS custom property, so all you have to do is set the ones you want to change. These are the light mode ones from the day i published this post:
-
-```css
-.daily-chart {
-  --klods-chart-1: #13817c;
-  --klods-chart-2: #71102e;
-  --klods-chart-3: #be7c1d;
-  --klods-chart-4: #322f7f;
-  --klods-chart-5: #a474c7;
-}
-```
-
-The first colour is the day's own, and the second is its opposite. The others are picked so that you can tell neighbours apart, even if you're red-green colour blind. Roll the dice at the top of the page, and watch this chart change!
 
 ## Try them
 
