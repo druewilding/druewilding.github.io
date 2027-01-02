@@ -52,6 +52,8 @@ Here's a whole chart:
 
 And here's all of the code for it:
 
+<div class="code-tabs" markdown="1">
+
 ```ts
 columnChart({
   label: "Books read each month",
@@ -66,7 +68,27 @@ columnChart({
 });
 ```
 
-That's it! You don't have to say how big it is, which numbers go up the side, or what colour anything should be. It's just as short in Ruby, where it's called `column_chart`.
+```ruby
+column_chart({
+  label: "Books read each month",
+  items: [
+    { label: "Jan", value: 4, amount: "4 books" },
+    { label: "Feb", value: 2, amount: "2 books" },
+    { label: "Mar", value: 5, amount: "5 books" },
+    { label: "Apr", value: 3, amount: "3 books" },
+    { label: "May", value: 7, amount: "7 books" },
+    { label: "Jun", value: 6, amount: "6 books" },
+  ],
+})
+```
+
+```html
+{% include klods-charts/books.html %}
+```
+
+</div>
+
+That's it! You don't have to say how big it is, which numbers go up the side, or what colour anything should be. Ruby is just as short, and the HTML is what they both make for you.
 
 That's the only code in this post, because i'd rather show you the charts. The code for all of them is in [the docs](/klods/docs/#charts).
 

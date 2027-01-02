@@ -122,6 +122,20 @@ There are six colours to use: `1` to `6`.
 
 Fenced code blocks get syntax highlighting in today's colours. Name the language after the backticks (` ```typescript `, ` ```gherkin `, ` ```bash `…).
 
+To show the same code in a few languages, put the blocks in a `code-tabs` box, and each one gets a tab. Without JavaScript, and in RSS readers, they're one under the other. The tabs' names are in `assets/js/code-tabs.js`.
+
+    <div class="code-tabs" markdown="1">
+
+    ```ts
+    …
+    ```
+
+    ```ruby
+    …
+    ```
+
+    </div>
+
 ### Tags and series
 
 - **New tag:** add it to `_data/tags.yml`, then copy a page in `blog/tag/` and change the slug. Jekyll doesn't generate tag pages by itself.

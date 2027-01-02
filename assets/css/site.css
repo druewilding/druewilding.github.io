@@ -898,6 +898,37 @@ kbd {
   border: 1px solid var(--klods-color-border);
 }
 
+/* The same code in a few languages (see assets/js/code-tabs.js). Long code
+   scrolls, so that changing tabs doesn't move the rest of the post */
+.code-tabs {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.code-tabs.klods-tabs {
+  display: block;
+}
+
+.code-tabs .klods-tabs__panel {
+  padding-top: 0.75rem;
+}
+
+.prose .code-tabs pre {
+  max-height: 17.5rem;
+  overflow-y: auto;
+}
+
+@media (min-width: 56rem) {
+  .prose .code-tabs {
+    margin-inline: -2rem;
+  }
+
+  .prose .code-tabs div.highlighter-rouge {
+    margin-inline: 0;
+  }
+}
+
 /* klods colours Rouge's token classes. Ruby :symbols look better as numbers
    than strings here. */
 .highlight .ss {
